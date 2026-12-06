@@ -1675,6 +1675,89 @@ Author: 热心网友
 dev: 君临
 Icon: https://is4-ssl.mzstatic.com/image/thumb/Purple124/v4/eb/b5/a8/ebb5a892-c161-c79f-ba51-2089219fb833/source/512x512bb.jpg
 
+Package: com.qq391160.cpucore
+Architecture: iphoneos-arm64
+Version: 2.0.500
+Priority: optional
+Section: Tweaks
+Maintainer: qq391160
+Installed-Size: 4428
+Depends: firmware (>= 16.0)
+Conflicts: com.huayuarc.cputhermal, com.huayuarc.cputhermalpro, com.qq391160.cpusentry
+Replaces: com.huayuarc.cputhermal, com.huayuarc.cputhermalpro, com.qq391160.cpusentry
+Filename: debs/com.qq391160.cpucore_2.0.500_iphoneos-arm64.deb
+Size: 675544
+MD5sum: 96ce9b44ded0e7fd83ebaf79ab5f09af
+SHA1: d5fb41c34e6633701b01265c701c5a186151897d
+SHA256: d667d60510e4643f8cd343acf94830859eec0d37f8ca708ddac21e6e6877092f
+SHA512: a33906e8a115b30c77b0ee97103d32a20d240cd4b2a46fa4b2af126045dcc95f1325587a3672516e475f0188b9c854e88a752c587b1b8a76ab8cbda69d2b9aa1
+Description: 三种模式一键切换的智能温控管理。 智能：游戏高性能、应用低频率、桌面原生、滑动提速、熄屏省电； 低功耗：全局省电，可放行个别应用； 性能模式：全局高性能，可单独压低指定应用； 每个应用可单独设置档位。
+Name: CPU智能温控(iOS16/17)
+Author: qq391160
+Icon: https://qq391160.github.io/repo/icons/thermal.png
+
+Package: com.qq391160.cpucore
+Architecture: iphoneos-arm64e
+Version: 2.0.500
+Priority: optional
+Section: Tweaks
+Maintainer: qq391160
+Installed-Size: 4700
+Depends: firmware (>= 16.0)
+Conflicts: com.huayuarc.cputhermal, com.huayuarc.cputhermalpro, com.qq391160.cpusentry
+Replaces: com.huayuarc.cputhermal, com.huayuarc.cputhermalpro, com.qq391160.cpusentry
+Filename: debs/com.qq391160.cpucore_2.0.500_iphoneos-arm64e.deb
+Size: 750988
+MD5sum: b4722f7c6b26a29feae2a0480aa84b0e
+SHA1: 60c6971a91faf16d9689ccde810a0ec6928a0214
+SHA256: 2048689e6f280442912d4eeb9482c8cf84d5d3e35fc8704cbd1b077f62054f06
+SHA512: 9aac94a997b20809ca8c6dbb3abc67be802b594ca223b143b8d8dcec0e8290528a2c9d693439b7e5a3d21c9c841b1db44e7332ebfd23743c281f5dd36c352482
+Description: 三种模式一键切换的智能温控管理。 智能：游戏高性能、应用低频率、桌面原生、滑动提速、熄屏省电； 低功耗：全局省电，可放行个别应用； 性能模式：全局高性能，可单独压低指定应用； 每个应用可单独设置档位。
+Name: CPU智能温控(iOS16/17)
+Author: qq391160
+Icon: https://qq391160.github.io/repo/icons/thermal.png
+
+Package: com.qq391160.pulloverplus
+Architecture: iphoneos-arm64
+Version: 1.0.567
+Priority: optional
+Section: Tweaks
+Maintainer: qq391160
+Conflicts: com.dao.pulloverpro, com.c1d3r.pulloverpro, com.huayuarc.pulloverplus
+Replaces: com.dao.pulloverpro, com.c1d3r.pulloverpro, com.huayuarc.pulloverplus
+Filename: debs/com.qq391160.pulloverplus_1.0.567_iphoneos-arm64.deb
+Size: 599804
+MD5sum: 5c25f26fd41f9e70091892b28e50f3fc
+SHA1: 60bdaf99a95fb8b5a05a97bd711bb8618901660e
+SHA256: 8fea3bd519d04f5d8f33f3e2901a14a904463cdd72993ed2f13a7ee195a42154
+SHA512: e3b7787d6720e8c80fbf50003d0aac96fb39126b65adcdda934c9c9275167e262da075291244e8e2f47e82a705ca5ac45933ba97b87b665d55b3b46ea4402360
+Description: 此插件基于 PullOver X（原作者 mlgm）与 PullOver Pro 修改；本版为 qq391160 的增强版。
+Name: PullOver Plus
+Author: qq391160（基于 mlgm 的 PullOver X）
+dev: mlgm
+Icon: https://mlgm66.github.io/icon/pullover.png
+
+Package: com.qq391160.pulloverplus
+Architecture: iphoneos-arm64e
+Version: 1.0.567
+Priority: optional
+Section: Tweaks
+Maintainer: qq391160
+Pre-Depends: rootless-compat(>= 0.9)
+Conflicts: com.dao.pulloverpro, com.c1d3r.pulloverpro, com.huayuarc.pulloverplus
+Replaces: com.dao.pulloverpro, com.c1d3r.pulloverpro, com.huayuarc.pulloverplus
+Filename: debs/com.qq391160.pulloverplus_1.0.567_iphoneos-arm64e.deb
+Size: 1198174
+MD5sum: cf2b032108c2d2a73cfd64b753b72c6d
+SHA1: 56a6435a6c1620180e0d7502a676198def9986c8
+SHA256: 98bea45074947815f6db833fa3b152154210667ffbb7e0700cb63ad6ec98f4ec
+SHA512: 5718ed1cfcfd13e7a7b79b3784477c596b9741abbdb0ac42476f49c685c8fc75ceeed6eac32f546d47159340734fe324c61926bc5e82c3c83d40358ab53231f3
+Description: 此插件基于 PullOver X（原作者 mlgm）与 PullOver Pro 修改；本版为 qq391160 的增强版。
+Name: PullOver Plus
+Author: qq391160（基于 mlgm 的 PullOver X）
+dev: mlgm
+Icon: https://mlgm66.github.io/icon/pullover.png
+
 Package: com.rain.dock
 Architecture: iphoneos-arm64
 Version: 3.6.2-1
