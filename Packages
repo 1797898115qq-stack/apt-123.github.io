@@ -3128,6 +3128,25 @@ Description: 微信主题盒子
 Name: 主题盒子（免授权）
 Author: Mao
 
+Package: com.tigisoftware.filza64bit
+Architecture: iphoneos-arm64e
+Version: 5.0.1-4
+Section: Utilities
+Maintainer: TIGI Software
+Installed-Size: 32452
+Depends: firmware (>= 15.0)
+Recommends: zip, tar
+Conflicts: com.tigisoftware.filza, com.tigisoftware.filza39
+Filename: debs/com.tigisoftware.filza64bit_5.0.1-4_iphoneos-arm64e.deb
+Size: 12403684
+MD5sum: 04ffba4f80fc367442c3a3ab842fa848
+SHA1: 44aeb5244f2c4cb99e8f1fbb3d4ad230371c288d
+SHA256: fce1bdcef31a121594158ceb169614a0b37a8b98747b32f238f68460ef2d3e60
+SHA512: 2e0759e82f3cb61efbe050d6613fd0a0da1f4bd093ab02f11982d3a7460dd6d3ed1ac7d92dd1ecce61db62ed370a3c012ad0bce54aaf6435982b75192be76c91
+Description: File Manager for iPhone, iPad, iPod Touch. Supports iOS 15+. This version only supports 64-bit devices
+Name: Filza File Manager 64-bit
+Author: TIGI Software
+
 Package: com.tlzypjy.douyinvirtualreward
 Architecture: iphoneos-arm64
 Version: 1.0
