@@ -1574,6 +1574,176 @@ Name: Actra
 Icon: https://mlgm66.github.io/icon/actra.png
 Author: mlgm
 
+Package: com.mlgm.actra
+Architecture: iphoneos-arm64
+Version: 2.0.0
+Section: Tweaks
+Maintainer: mlgm
+Installed-Size: 4360
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader, com.opa334.altlist, uikittools, launchctl
+Conflicts: com.example.actra-plugin
+Filename: debs/com.mlgm.actra_2.0.0_iphoneos-arm64.deb
+Size: 931954
+MD5sum: d7a4542e469566343073dadb4a7056ea
+SHA1: d210d86d7b0ff709153a35dbc2f37d45614e7093
+SHA256: eca72ebb1db0ce5d2ddc96e86ba0c5bce0870c41905400b39dabf4b445dc77db
+SHA512: 5a3e8e9f67af59b56d0f2844f3983becfd365476038ce23950ceacc082fa3e1986038fc31ccbb0d3341bb6a51ec82e7013f21b46d46d09fd2737cc32c66a687e
+Description: 手势与事件自动化工具
+Name: Actra
+Icon: https://mlgm66.github.io/icon/actra.png
+Author: mlgm
+
+Package: com.mlgm.actra
+Architecture: iphoneos-arm64e
+Version: 2.0.0
+Section: Tweaks
+Maintainer: mlgm
+Installed-Size: 4360
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader, com.opa334.altlist, uikittools, launchctl
+Conflicts: com.example.actra-plugin
+Filename: debs/com.mlgm.actra_2.0.0_iphoneos-arm64e.deb
+Size: 929538
+MD5sum: 4be1838ea19b5e164231a9847ec75b1d
+SHA1: e0776ddcef16274f1fd777eeff26da1d10044def
+SHA256: 74fa5676317e77b748b973c1cf1b70c9b36eebfc0f9224b7614dcb31cb463392
+SHA512: bcf3596e412cdf2ea058e0807b01c1c66ae1eaf9fdacb207f5c67b0187f7b1a7f1cde2af69f21393947ad7b86cc9768610c0ec9145569797dff8083e627853aa
+Description: 手势与事件自动化工具
+Name: Actra
+Icon: https://mlgm66.github.io/icon/actra.png
+Author: mlgm
+
+Package: com.mlgm.airdropx
+Architecture: iphoneos-arm64
+Version: 1.0.2
+Section: Tweaks
+Maintainer: mlgm
+Installed-Size: 292
+Depends: firmware (>= 16.2), mobilesubstrate
+Filename: debs/com.mlgm.airdropx_1.0.2_iphoneos-arm64.deb
+Size: 67858
+MD5sum: 3884ac7480362a31456cb74330b26df5
+SHA1: 1d33c9c3491a2eb7c514c36725a2738368701af3
+SHA256: 8179f467aea4263f1666219098985e21cb770ad44cee255e996023c470337090
+SHA512: 8d1a0fed3f5dc0b2e6de4aabb1a56ca6e59ec532048020d0eba804953f3d75dadb0f8a6c892379accb201395141fc8777058bdcd4c544e6c6e72ff48daebde1d
+Description: 为控制中心「隔空投送」新增「所有人（无限制）」模式，并向 Actra 提供四种接收模式动作。
+Name: AirDropX
+Author: mlgm
+Icon: https://mlgm66.github.io/icon/airdropx.png
+
+Package: com.mlgm.airdropx
+Architecture: iphoneos-arm64e
+Version: 1.0.2
+Section: Tweaks
+Maintainer: mlgm
+Installed-Size: 292
+Depends: firmware (>= 16.2), mobilesubstrate
+Filename: debs/com.mlgm.airdropx_1.0.2_iphoneos-arm64e.deb
+Size: 67840
+MD5sum: 179cf71bc9c5348b5091a75f62bcd15b
+SHA1: 7a6b1da5b96d3b324c5476d294578e3a71ed6e2f
+SHA256: 6d3266325fb0726c4ca5acf3046321888e4ff9a35176205a4669f4794cc77084
+SHA512: 425a16936eb815a0289f0738695c65becb97a13e092dace6c37397347903701df72bfd6853888773956ff8474d8ba4e1b690cd811fd0873d50f267d452f77cda
+Description: 为控制中心「隔空投送」新增「所有人（无限制）」模式，并向 Actra 提供四种接收模式动作。
+Name: AirDropX
+Author: mlgm
+Icon: https://mlgm66.github.io/icon/airdropx.png
+
+Package: com.mlgm.appdata
+Architecture: iphoneos-arm64
+Version: 1.4.0
+Section: Tweaks
+Maintainer: mlgm
+Installed-Size: 1240
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Conflicts: com.fouadraheb.appdata
+Replaces: com.fouadraheb.appdata
+Filename: debs/com.mlgm.appdata_1.4.0_iphoneos-arm64.deb
+Size: 220552
+MD5sum: 99a466ea475a5fbdecdaef81fa880d50
+SHA1: c8457c63f95384302bcf33e16668b531aa6faba9
+SHA256: bd63913fb72967c1f829a7152f1da021ca471e605e31c71997c19bcde6154df8
+SHA512: ab0a7c1eca3368c5f9e249878cf1ba1acaceedb7ade03674b93e1917f583a832777900a132eb7c2cb4c0792d996c79f32db6b5e0d5d5f0d509c0e82cbe6c3802
+Description: 上滑或长按桌面图标，即可查看和管理应用数据，清理缓存并自定义图标与名称。
+Name: AppData
+Author: Fouad Raheb <support@fouadraheb.com>
+Icon: https://mlgm66.github.io/icon/appdata.png
+
+Package: com.mlgm.appdata
+Architecture: iphoneos-arm64e
+Version: 1.4.0
+Section: Tweaks
+Maintainer: mlgm
+Installed-Size: 1240
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Conflicts: com.fouadraheb.appdata
+Replaces: com.fouadraheb.appdata
+Filename: debs/com.mlgm.appdata_1.4.0_iphoneos-arm64e.deb
+Size: 217532
+MD5sum: 6a37b863e50bc68ab5605f65cf9c6e31
+SHA1: 5e817352646d7108f8522dec13fad28770c0368f
+SHA256: 6858cd230c797d69aa3aa88e7851a3a8183112b75f8bc581810b5f5b1735108e
+SHA512: 4d70d8c13bb5880336ab948beeb6a50757fc78b6876653cee3611142b8f862ad599dcf0195397d37e57ad5e3d4b86a744556ee518b3b851b26bb259426774676
+Description: 上滑或长按桌面图标，即可查看和管理应用数据，清理缓存并自定义图标与名称。
+Name: AppData
+Author: Fouad Raheb <support@fouadraheb.com>
+Icon: https://mlgm66.github.io/icon/appdata.png
+
+Package: com.mlgm.autovarclean
+Architecture: iphoneos-arm64e
+Version: 1.1.1
+Section: Tweaks
+Maintainer: mlgm
+Installed-Size: 272
+Depends: firmware (>= 15.0), mobilesubstrate, launchctl, com.mlgm.actra
+Filename: debs/com.mlgm.autovarclean_1.1.1_iphoneos-arm64e.deb
+Size: 40546
+MD5sum: 596a9bb24c8122c162970189cf612b26
+SHA1: ee96d1103ac55c488371d68a2167ac16adb552d8
+SHA256: 0238185862358ca3e90ac4ee8834eced0aa77056d654f5a2f5ff82c3a3705fdd
+SHA512: e9c188af724c376d54616e88acde7f80e6426cdddfa5ebe5dae28f92161805922e7722b1a0d139ddcdb7fb312549a806b14ba659e92c5154e24f332adfad525d
+Description: 通过 Actra 执行 RootHide ManagerApp 的 Var 清理。
+Name: Auto VarClean
+Author: mlgm
+Icon: https://mlgm66.github.io/icon/AutoVarClean.png
+
+Package: com.mlgm.clippa
+Architecture: iphoneos-arm64
+Version: 1.2
+Priority: optional
+Section: Tweaks
+Maintainer: mlgm
+Installed-Size: 5388
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader, com.opa334.ccsupport, com.mlgm.clippa.shells (>= 1.0)
+Filename: debs/com.mlgm.clippa_1.2_iphoneos-arm64.deb
+Size: 811092
+MD5sum: cba50680c70e05c6e047830eec329992
+SHA1: 335ac62e0089d34022d404ef0a559cd5ac4b3956
+SHA256: dc72136311ab8910b34a71376bd6cf933cbd3e1cef60d2767724de243e3ddd35
+SHA512: 7512407fa8ada88ed1c344a3dc19446056fc1627c4a7f8188005db967c8ed5ce85c43f3a5d0f27e55523bf84b080d1a85ccd5cac1414df35248a755fe946dc92
+Description: 截图与悬浮贴图工具。
+Name: Clippa
+Author: mlgm
+Icon: https://mlgm66.github.io/icon/clippa.png
+
+Package: com.mlgm.clippa
+Architecture: iphoneos-arm64e
+Version: 1.2
+Priority: optional
+Section: Tweaks
+Maintainer: mlgm
+Installed-Size: 5404
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader, com.opa334.ccsupport, com.mlgm.clippa.shells (>= 1.0)
+Filename: debs/com.mlgm.clippa_1.2_iphoneos-arm64e.deb
+Size: 814472
+MD5sum: 6431bbe271b64f05ebf3894a6cee2ec9
+SHA1: 5c0af18778101fbbeca07ebb8537992eccc6ca1f
+SHA256: b853a27429703dc183b6a5f2d0208a43c121ca33ff7f7e249363a2bdcf2bdf19
+SHA512: cac6563ebb9ef4a794d999987bfbf449c738f8c0fef3afb91fe8780dd7dc839c73f0dca88a7f107a421b76c9336e7f934e2392bf8c6fa811644de566fd8b3e56
+Description: 截图与悬浮贴图工具。
+Name: Clippa
+Author: mlgm
+Icon: https://mlgm66.github.io/icon/clippa.png
+
 Package: com.mowang.neicunyouhua
 Architecture: iphoneos-arm64
 Version: 0.1.6
