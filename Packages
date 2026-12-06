@@ -5258,6 +5258,26 @@ Name: 微信净化 2026.04
 icon: https://TrollStoreX.Github.io/sileodepiction/WechatPure/icon.png
 SileoDepiction: https://TrollStoreX.Github.io/sileodepiction/WechatPure/js.json
 
+Package: xc.lzsxcl.o2pro
+Architecture: iphoneos-arm64
+Version: 19.0.1BT
+Section: Tweaks
+Maintainer: lzsxcl
+Installed-Size: 32212
+Depends: mobilesubstrate, preferenceloader, firmware (>= 14.0)
+Filename: debs/o2proVH.deb
+Size: 13309788
+MD5sum: 4d9767ab1a66ab8073bf2bd9675e6415
+SHA1: 70cbf0393641d2baf1f9f2e288ffe8854cc808b6
+SHA256: 070555f3889c58c85db05e40e53fc22f9f418e1c03ecfb6bbdec7b92627e912d
+SHA512: a3aacf2ff4296a554cd90d44ed35807230fdeb01da16c185c0bd94add75b3fde01386ab94c34ddbcd36f13a3b6504fb85d97e44ccad873f3d88764f4a9ee1b6c
+Description: TOOL TINH CHỈNH IPHONE BETA 1
+Name: o2Pro Việt Hoá
+Author: lzsxcl
+Depiction: https://lzsxcl.github.io/repo/depictions/?p=xc.lzsxcl.o2
+Sileodepiction: https://lzsxcl.github.io/repo/sileodepictions/xc.lzsxcl.o2/depiction.json
+Icon: http://cdn.share.lzsxcl.cc/Tweak/o2Pro.jpg
+
 Package: org.mlgm.sileo
 Architecture: iphoneos-arm64e
 Version: 2.5.1-22
@@ -5350,6 +5370,23 @@ SHA512: f0e7235eb5a9f660129f9ff3718440ae4c63b378fc2188755a165bd28db82d9be681838b
 Description: Compat Layer for Rootless Tweaks
 Name: rootless-compat
 Author: roothide
+
+Package: com.vivostyle.tweak
+Architecture: iphoneos-arm64
+Version: 1.0.0
+Section: Tweaks
+Maintainer: huy
+Installed-Size: 412
+Depends: ellekit, preferenceloader, firmware (>= 15.0)
+Filename: debs/vivostyle_rootless.deb
+Size: 30270
+MD5sum: 98f64294f64014c11814d38c7bf6be8d
+SHA1: 5cc0ad9d63c11436a70448e3dfe24a09373242dd
+SHA256: b1ba7078635714224775be6aad382f774741330bcdd4e77197401c3951021f33
+SHA512: 40fc368a4d5e897f60369834c1896840fb3daff4f9e37902182d78dcedda04fceaf5ef5913764116b8d0a6fbb4677f5793a8cf9e765e63b6e5327702bbb0cea3
+Description: vivo OriginOS-style gyroscope "Flip Card" lock screen wallpapers — tilt to cross-fade between your own photos, with parallax depth. Configurable in Settings.
+Name: VivoStyle
+Author: huy
 
 Package: wacljcr.batteryanalyzer
 Architecture: iphoneos-arm64
