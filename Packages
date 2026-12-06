@@ -108,6 +108,27 @@ Author: sunshinesong
 Sponsor: 搬运工
 Icon: https://chinesebuilding.club/pic/cydia.png
 
+Package: byg.iosios.net.settingsrevamp
+Architecture: iphoneos-arm64e
+Version: 3.0.1-1
+Section: 插件依赖
+Maintainer: 搬运工
+Installed-Size: 888
+Pre-Depends: rootless-compat (>= 0.9)
+Depends: mobilesubstrate, preferenceloader, com.mrgcgamer.libgcuniversal, firmware (>= 14)
+Conflicts: com.creaturecoding.shuffle, com.trappledestek.ikset, pro.ikghd.iksettings, preferenceloader.rootless.tops, org.mr.settingswidgets, com.trappledestek.settingswidgets, com.shepgoba.settingswidgets, preferenceloader.rootless.top, com.hk.settingsrevamp.cn.rl
+Filename: debs/byg.iosios.net.settingsrevamp_3.0.1-1_iphoneos-arm64e.deb
+Size: 522430
+MD5sum: 0c93ec37456bf5479ebd6b080ef2725f
+SHA1: 3dcda737c777dd37c846a3eba69fba86374ef3e1
+SHA256: 5a4c6d39903f9cf076dc2d27ea60eb88acf870e0678f6336c027fec0973dc5f0
+SHA512: e6d85083e70592f768d3a2154701cf3d6f1fbea4a7878a29a0f6048bb007f2b02e9ab421ab3466ffd812fd5a1fbe87e2b0d0ab2a2d3cfd6c18c7e2c44bafc0d0
+Description: Customize the ios settings page插件设置归类，一款将插件归类，美化系统设置的插件，已最新汉化，无需汉化包！可以更换设置背景图片，把插件归纳到一起！具体可以观看插件介绍，非常的nice！后续有更新，等搬运工源第一时间更新！2.1.1旧版本搬运工源群文件里有！
+Name: SettingsRevamp-设置归类
+Author: SOPPPra
+Sponsor: 搬运工
+Icon: https://chinesebuilding.club/pic/cydia.png
+
 Package: cn.octoforce.copyvault
 Architecture: iphoneos-arm64
 Version: 1.9.0-1
@@ -1570,6 +1591,26 @@ Description: Automatic low-free-memory monitoring with guarded reclamation and S
 Name: AutoMemGuard
 Author: AutoMemGuard local project
 
+Package: com.mrgcgamer.libgcuniversal
+Architecture: iphoneos-arm64e
+Version: 1.7.0
+Section: Development
+Maintainer: MrGcGamer
+Installed-Size: 380
+Provides: com.mrgcgamer.libgcimagepicker, com.mrgcgamer.libgccolorpicker
+Pre-Depends: rootless-compat (>= 0.9)
+Depends: firmware (>= 14.0) | ws.hbang.alderis, firmware (>= 12.0)
+Filename: debs/com.mrgcgamer.libgcuniversal_1.7.0_iphoneos-arm64e.deb
+Size: 123528
+MD5sum: 7a6eeb707953b8339cc442f560314b7d
+SHA1: 6a65032f7013330f0d96fca46a5db8a80b313822
+SHA256: 60407f4159bc396c0ef3016a0db3bb31e40a2feb99eb828d824915afb4d21c98
+SHA512: 73612f22030f687101fafcecfec0057be4fb87950f07ea5974d56b04d8a9a3ffc4b26b09327bf94fc27a52eb41b2202d6a697f8bdb5e5716cf8ffbe2a9f7fe31
+Description: An awesome library of some sort!!
+Tag: role::developer
+Name: LibGcUniversal
+Author: MrGcGamer
+
 Package: com.muzi.mutool
 Architecture: iphoneos-arm64
 Version: 2.2.83-1
@@ -2007,6 +2048,24 @@ Description: Multiple containers for your applications!
 Name: Crane
 Author: opa334
 
+Package: com.opa334.libsandy
+Architecture: iphoneos-arm64e
+Version: 1.1.6-4
+Section: System
+Maintainer: opa334
+Installed-Size: 468
+Filename: debs/com.opa334.libsandy_1.1.6-4_iphoneos-arm64e.deb
+Size: 45996
+MD5sum: 79ce3b491989d0e775cc324cd8a906f6
+SHA1: 9fcb65e9e2b24dedcd16f620caa53a14ddec69f5
+SHA256: 3b22f89afa6811633f4eeba7ac3aa3fcde32ea4320ca248b3a80188d23617df7
+SHA512: 3ccadcfbe056320157756bcfbdec319b971023b0940dcdf869e31c42b4e0ad447190c99a9306505dbdc306c10a1fb3e6905a25935c22d250de68d66ff05eee10
+Description: Securely extend the sandbox of system processes and user applications
+Tag: role::developer
+Name: libSandy
+Depiction: https://moreinfo.thebigboss.org/moreinfo/depiction.php?file=libsandyDp
+Author: opa334
+
 Package: com.qimiao.WCRefine
 Architecture: iphoneos-arm64
 Version: 2.1-5beta1
@@ -2197,6 +2256,26 @@ SHA512: f8ab5e0071e361015c32eba45472696e75d00e31a3ce830304fcae56d23219a6df5f46bb
 Description: JSC security hardening for WebContent process. Configures JavaScriptCore options to eliminate exploit primitives (addrof/fakeobj, JIT type confusion, GC UAF). Enabled by default!
 Name: lockdown
 Author: roothide
+
+Package: com.roothide.patcher
+Architecture: iphoneos-arm64e
+Version: 2.1.4-1+debug
+Section: Utilities
+Maintainer: roothide
+Installed-Size: 4124
+Depends: firmware (>= 15.0), libxar1, ldid, file, dpkg, gawk, plutil (>= 0.2.2-1), uikittools (>= 2.1.6-4)
+Filename: debs/com.roothide.patcher_2.1.4-1_2Bdebug_iphoneos-arm64e.deb
+Size: 2823170
+MD5sum: 9a3a10eab6da0dfd99f99a17f9cd27fb
+SHA1: d0cb5481244e8859ddd20ff0fdec665b6a1b432b
+SHA256: 18152a94d14bf72c7b5bf294f0fe0543ce3d38f7080a405d007251fdc0f209bb
+SHA512: 01364ecfca02aa412c204daba4284323aca3f1a569fbb05fef5346022fdd0032a3e448dfdd7198d8c4aa763aa4906387db16dcfaba76f25befe9c0776787d766
+Description: patch rootless package to roothide, not work for all packages.
+Name: RootHide Patcher
+Author: roothide
+Icon: https://github.com/roothide/RootHidePatcher/blob/master/derootifier-2-modified.png?raw=true
+Depiction: https://github.com/roothide/RootHidePatcher
+Support: https://github.com/roothide/RootHidePatcher
 
 Package: com.secretfriend.wechat
 Architecture: iphoneos-arm64
@@ -3085,6 +3164,144 @@ Description: 拨动静音开关时不再弹出屏幕顶部的「静音/响铃」
 Name: 隐藏静音弹窗
 Author: wacljcr
 
+Package: com.wacljcr.qqmixtxtimg
+Architecture: iphoneos-arm64
+Version: 1.0.6
+Section: Tweaks
+Maintainer: wacljcr
+Installed-Size: 360
+Depends: firmware (>= 14.0), mobilesubstrate | ellekit, preferenceloader
+Filename: debs/com.wacljcr.qqmixtxtimg_1.0.6_iphoneos-arm64.deb
+Size: 31318
+MD5sum: 57faba5f6c7e9fc002109776cecde035
+SHA1: 89224d5e647c20476e769972878abcc0cdb468ea
+SHA256: d3b267b1a811b27c15ff23f5b29f4fdfa54c3f830fc9bb7f49d8979b7e5e0f25
+SHA512: 96e652031ba91adb83211210fc4052d808cca87faf97ae93c3f6c5458344625ebf75edf9eacb25045adbe265ba707907554f439e7acf1f710b1f24f42d7995d7
+Description: 本插件仅适配Relaxin越狱， iOS系统版本16.6。多巴胺用户谨慎安装，不生效请卸载。感谢配合。
+ 让移动端 QQ 像电脑端一样把「图片 + 文字」合并成一条消息发送。
+ 在聊天发送流程里，把已选图片与输入框文字合并进同一条消息（text element + image element），
+ 不再需要先把图发完再补文字。支持 iOS 14+ rootless 越狱（Dopamine / Relaxin / RootHide）。
+ 设置入口：设置 → QQ图文同发。
+Name: QQ图文同发
+Author: wacljcr
+SileoDepiction: https://wacljcr.github.io/mumu/depictions/com.wacljcr.qqmixtxtimg.json
+Depiction: https://wacljcr.github.io/mumu/depictions/com.wacljcr.qqmixtxtimg.html
+
+Package: com.wacljcr.qqmixtxtimg
+Architecture: iphoneos-arm64
+Version: 1.0.7
+Section: Tweaks
+Maintainer: wacljcr
+Installed-Size: 392
+Depends: firmware (>= 14.0), mobilesubstrate | ellekit, preferenceloader
+Filename: debs/com.wacljcr.qqmixtxtimg_1.0.7_iphoneos-arm64.deb
+Size: 38580
+MD5sum: fc107718dd56635adb99e22101a3dfa4
+SHA1: 227a605874b80c30099a779a7d4a2cf9c4ac0c8e
+SHA256: b9bd91da1b7c957b7464ad0d1aa622b90ae8d87976ce7d31ddb7f7a400b8321c
+SHA512: 300f7ec2cc9035687fd6ff2ec6d95b7833f311cf2231a83d7e9a5195bb2925375c4d1d2728809a6c7a0097814d1ff7dc448458716ea71c0106515b717f3552af
+Description: 本插件仅适配Relaxin越狱， iOS系统版本16.6。多巴胺用户谨慎安装，不生效请卸载。感谢配合。
+ 让移动端 QQ 像电脑端一样把「图片 + 文字」合并成一条消息发送。
+ 在聊天发送流程里，把已选图片与输入框文字合并进同一条消息（text element + image element），
+ 不再需要先把图发完再补文字。支持 iOS 14+ rootless 越狱（Dopamine / Relaxin / RootHide）。
+ 设置入口：设置 → QQ图文同发。
+Name: QQ图文同发
+Author: wacljcr
+SileoDepiction: https://wacljcr.github.io/mumu/depictions/com.wacljcr.qqmixtxtimg.json
+Depiction: https://wacljcr.github.io/mumu/depictions/com.wacljcr.qqmixtxtimg.html
+
+Package: com.wacljcr.qqmixtxtimg
+Architecture: iphoneos-arm64
+Version: 1.1.11
+Section: Tweaks
+Maintainer: wacljcr
+Installed-Size: 424
+Depends: firmware (>= 14.0), mobilesubstrate | ellekit, preferenceloader
+Filename: debs/com.wacljcr.qqmixtxtimg_1.1.11_iphoneos-arm64.deb
+Size: 55098
+MD5sum: d7111a73750d2aa233d3472984811bbc
+SHA1: 43cd8bd395529ba489df28a9b237e61da058b433
+SHA256: f8f9fc42f253bb4e130693bb69c51fe5dd2828894f47f1c12b63bcee5bdade51
+SHA512: 21991f938954f3bcad944dff0dee970f3e542949954e676a416a72665382402af496e69aeff5e022be7fc2c2ec908dfbc54fb249726b4abd998ca13253a67cfd
+Description: 本插件仅适配Relaxin越狱， iOS系统版本16.6。多巴胺用户谨慎安装，不生效请卸载。感谢配合。
+ 让移动端 QQ 像电脑端一样把「图片 + 文字」合并成一条消息发送。
+ 在聊天发送流程里，把已选图片与输入框文字合并进同一条消息（text element + image element），
+ 不再需要先把图发完再补文字。支持 iOS 14+ rootless 越狱（Dopamine / Relaxin / RootHide）。
+ 设置入口：设置 → QQ图文同发。
+Name: QQ图文同发
+Author: wacljcr
+SileoDepiction: https://wacljcr.github.io/mumu/depictions/com.wacljcr.qqmixtxtimg.json
+Depiction: https://wacljcr.github.io/mumu/depictions/com.wacljcr.qqmixtxtimg.html
+
+Package: com.wacljcr.qqmixtxtimg
+Architecture: iphoneos-arm64
+Version: 1.1.13
+Section: Tweaks
+Maintainer: wacljcr
+Installed-Size: 424
+Depends: firmware (>= 14.0), mobilesubstrate | ellekit, preferenceloader
+Filename: debs/com.wacljcr.qqmixtxtimg_1.1.13_iphoneos-arm64.deb
+Size: 55988
+MD5sum: f158623160f5d390b8ebdad84a8408e9
+SHA1: f112bcd704a8aced0a36d1ca471c24649e5c555e
+SHA256: 72b61d5359b205ccfeb794867092b71f846ec6acac660bbe0406293c883c0924
+SHA512: a5b8029586bb182a322176bc576affad729a03ac5508cb2e5fac8644e420af5fb2ebb893cf51fb195e99d69c8c5efcb1566bbe0a9a87deda08a60fdf2668ee5d
+Description: 本插件仅适配Relaxin越狱， iOS系统版本16.6。多巴胺用户谨慎安装，不生效请卸载。感谢配合。
+ 让移动端 QQ 像电脑端一样把「图片 + 文字」合并成一条消息发送。
+ 在聊天发送流程里，把已选图片与输入框文字合并进同一条消息（text element + image element），
+ 不再需要先把图发完再补文字。支持 iOS 14+ rootless 越狱（Dopamine / Relaxin / RootHide）。
+ 设置入口：设置 → QQ图文同发。
+Name: QQ图文同发
+Author: wacljcr
+SileoDepiction: https://wacljcr.github.io/mumu/depictions/com.wacljcr.qqmixtxtimg.json
+Depiction: https://wacljcr.github.io/mumu/depictions/com.wacljcr.qqmixtxtimg.html
+
+Package: com.wacljcr.qqmixtxtimg
+Architecture: iphoneos-arm64
+Version: 1.1.5
+Section: Tweaks
+Maintainer: wacljcr
+Installed-Size: 392
+Depends: firmware (>= 14.0), mobilesubstrate | ellekit, preferenceloader
+Filename: debs/com.wacljcr.qqmixtxtimg_1.1.5_iphoneos-arm64.deb
+Size: 43544
+MD5sum: 25f49bbe2064f11f8ef03fca3d1f5893
+SHA1: fa45a5019212d3c71a279695d5433b5fec6fa79f
+SHA256: db5c052c3e2f1ff421e74ecc97c73fda5aeaac49931d19699789ff5f0b9e9476
+SHA512: 48c10c88943a04e7e13bd6ec9e8aa4d5783ed6359bbc71b1cee0295c654a687e299a4daac0b385017282869e7e69144e3e3bd1a3f3dff51209c2de4fbed5891a
+Description: 本插件仅适配Relaxin越狱， iOS系统版本16.6。多巴胺用户谨慎安装，不生效请卸载。感谢配合。
+ 让移动端 QQ 像电脑端一样把「图片 + 文字」合并成一条消息发送。
+ 在聊天发送流程里，把已选图片与输入框文字合并进同一条消息（text element + image element），
+ 不再需要先把图发完再补文字。支持 iOS 14+ rootless 越狱（Dopamine / Relaxin / RootHide）。
+ 设置入口：设置 → QQ图文同发。
+Name: QQ图文同发
+Author: wacljcr
+SileoDepiction: https://wacljcr.github.io/mumu/depictions/com.wacljcr.qqmixtxtimg.json
+Depiction: https://wacljcr.github.io/mumu/depictions/com.wacljcr.qqmixtxtimg.html
+
+Package: com.wacljcr.qqmixtxtimg
+Architecture: iphoneos-arm64
+Version: 1.2
+Section: Tweaks
+Maintainer: wacljcr
+Installed-Size: 428
+Depends: firmware (>= 14.0), mobilesubstrate | ellekit, preferenceloader
+Filename: debs/com.wacljcr.qqmixtxtimg_1.2_iphoneos-arm64.deb
+Size: 54346
+MD5sum: 371b509e77bec473848aaca30d5d2863
+SHA1: ddb0870485a87f3079379f2672efc7d2ad868fc2
+SHA256: 0342d4dce339bca56e0e52726c90d1f8e32c6fcc5be9b9151a99b612ffd420e5
+SHA512: f9885eda637435fd38363c982602be01687cd288e9b8654cca94c410c1a93986857fa2e334e7535ab175674662867993f74fe388dab7aab41aedfd59896d35bd
+Description: 本插件仅适配Relaxin越狱， iOS系统版本16.6。多巴胺用户谨慎安装，不生效请卸载。感谢配合。
+ 让移动端 QQ 像电脑端一样把「图片 + 文字」合并成一条消息发送。
+ 在聊天发送流程里，把已选图片与输入框文字合并进同一条消息（text element + image element），
+ 不再需要先把图发完再补文字。支持 iOS 14+ rootless 越狱（Dopamine / Relaxin / RootHide）。
+ 设置入口：设置 → QQ图文同发。
+Name: QQ图文同发
+Author: wacljcr
+SileoDepiction: https://wacljcr.github.io/mumu/depictions/com.wacljcr.qqmixtxtimg.json
+Depiction: https://wacljcr.github.io/mumu/depictions/com.wacljcr.qqmixtxtimg.html
+
 Package: com.wacljcr.restartcc
 Architecture: iphoneos-arm64
 Version: 2.3.4
@@ -3825,6 +4042,54 @@ Description: 破解软件会员合集，无需依赖，不会影响系统进程�
 Name: 去他妈的充值会员
 Author: fuck vip <kk99588077@gmail.com>
 
+Package: com.yzdmm.kkgameautologin
+Architecture: iphoneos-arm64e
+Version: 1.0.16
+Section: Tweaks
+Maintainer: yzdmm
+Filename: debs/com.yzdmm.kkgameautologin_1.0.16_iphoneos-arm64e.deb
+Size: 25460
+MD5sum: 6fd29555de2a2cfd306527fb078c404a
+SHA1: d3bb316777884a0e8968444b747ecfca8478cdb5
+SHA256: 5c32e61c2ae7f18dfb5111f5cce4f6f9f84c938c0f4fe4626e9b774620e4f0d3
+SHA512: 16456524e33f454ef4ef4057da04f1ae38358819d519e92b5802a19a99da2fe167e3297de110f874d53bdf434a046e2c19b05e32106bbc2c943498ec738962bc
+Description: 本插件仅适配Relaxin越狱， iOS系统版本16.6。多巴胺用户谨慎安装，不生效请卸载。感谢配合。
+ 用于验证（免登录）
+Name: KKGameAutoLogin
+Author: yzdmm
+
+Package: com.yzdmm.kkgameautologin
+Architecture: iphoneos-arm64e
+Version: 1.0.17
+Section: Tweaks
+Maintainer: yzdmm
+Filename: debs/com.yzdmm.kkgameautologin_1.0.17_iphoneos-arm64e.deb
+Size: 7608
+MD5sum: 09004ef61ea269fcd1c9e58b21dcba95
+SHA1: 1df233927a92d150a6d9d9515bbdeace2c22a383
+SHA256: 6663c56c82790372a7316b2b1a7bbac76ae45148a1b167dace390f8d0e3c6baa
+SHA512: 083e6dd75bad4fcb33eef56b810fd2ab350317d8a9efbad1dd67191ad46441373979fe123b407e5a0f3594a40f46d46d93f622637df27a85f5591ac93fbc1734
+Description: 本插件仅适配Relaxin越狱， iOS系统版本16.6。多巴胺用户谨慎安装，不生效请卸载。感谢配合。
+ 用于验证（免登录）
+Name: KKGameAutoLogin
+Author: yzdmm
+
+Package: com.yzdmm.kkgameautologin
+Architecture: iphoneos-arm64e
+Version: 1.0.18
+Section: Tweaks
+Maintainer: yzdmm
+Filename: debs/com.yzdmm.kkgameautologin_1.0.18_iphoneos-arm64e.deb
+Size: 9760
+MD5sum: 3699d8f81469a57fa3c618ed44b9d805
+SHA1: c7eb888aa1144a992d9cbad184e42491d7546e8f
+SHA256: 3faba4bf2039cb3c7e4b6dfd85baabff4456a111c58da3572d7c3a641663ba60
+SHA512: 955c332bef4ace85e6fc1b1359eb2ed73691f5ab60de15192eac0a83170217c4eb89e08b11df3aba4d82046fcdfc833b7aab4dae0e59c4071453777b4a5db2df
+Description: 本插件仅适配Relaxin越狱， iOS系统版本16.6。多巴胺用户谨慎安装，不生效请卸载。感谢配合。
+ 游戏授权页免输账密自动登录（支持 netlify 代理中继站）
+Name: KKGameAutoLogin
+Author: yzdmm
+
 Package: com.yzdmm2024.myvoice
 Architecture: iphoneos-arm64
 Version: 2.8.83
@@ -3945,6 +4210,96 @@ Description: Recognize the type of data in a file using "magic" numbers
  .
  This package contains the file program itself.
 
+Package: gawk
+Architecture: iphoneos-arm64e
+Version: 5.1.0-2
+Multi-Arch: foreign
+Priority: important
+Section: Utilities
+Maintainer: RootHide <RootHideDev@twitter>
+Installed-Size: 3236
+Provides: awk
+Depends: roothide (>= 0.0.6), libiosexec1 (>= 1.3.1), libintl8, libreadline8, libmpfr6, libgmp10
+Filename: debs/gawk_5.1.0-2_iphoneos-arm64e.deb
+Size: 1274806
+MD5sum: dbbfa9bfeb80848aa05cb889ebcad10d
+SHA1: e86bc4a28f357c26cb58b452b6ff08633b78a184
+SHA256: db91a471f6f5dc57b6d312d904c792d2cf9ccf7c2ec2bdac707727dc492e7b4c
+SHA512: 006279677a9a617b410eb1e1e974bf3d6d4d9819b6c6c740fcd8b5a1839a35478982c59d3398b27f5e78aaa475afe01e3b183af37e9762262da80193d052b66c
+Homepage: http://www.gnu.org/software/gawk/
+Description: GNU awk, a pattern scanning and processing language
+ `awk', a program that you can use to select particular records in a
+ file and perform operations upon them.
+ .
+ Gawk is the GNU Project's implementation of the AWK programming language.
+ It conforms to the definition of the language in the POSIX 1003.2 Command
+ Language And Utilities Standard. This version in turn is based on the
+ description in The AWK Programming Language, by Aho, Kernighan, and
+ Weinberger, with the additional features defined in the System V Release
+ 4 version of UNIX awk. Gawk also provides more recent Bell Labs awk
+ extensions, and some GNU-specific extensions.
+
+Package: libmagic1
+Architecture: iphoneos-arm64e
+Version: 5.43
+Priority: important
+Section: Libraries
+Maintainer: RootHide <RootHideDev@twitter>
+Installed-Size: 7996
+Depends: roothide (>= 0.0.6), libiosexec1 (>= 1.3.1), liblzma5 (>= 5.2.5)
+Conflicts: file (<< 5.43)
+Replaces: file (<< 5.43)
+Filename: debs/libmagic1_5.43_iphoneos-arm64e.deb
+Size: 687514
+MD5sum: 301dba213388a52f6c4229331d6ddceb
+SHA1: dd56cda2f8f1e2c6dc360afbc2f52c71f69f7aaa
+SHA256: 9660091fd990e4430924486df7220a37dbd00ff73241ed87a5b50af00f2f7ea4
+SHA512: a2abd6d46ed516f0659266ce5e3060afbdb8ec98b0004925efaef2e77a1215b0b65709d7d8368654d6cc5d660d1169e6fe9d5dfba283e0edf5525675fea2097d
+Description: Recognize the type of data in a file using "magic" numbers - library
+ This library can be used to classify files according to magic number
+ tests. It implements the core functionality of the file command.
+
+Package: libmpfr6
+Architecture: iphoneos-arm64e
+Version: 4.1.0
+Priority: optional
+Section: Libraries
+Maintainer: RootHide <RootHideDev@twitter>
+Installed-Size: 516
+Depends: roothide (>= 0.0.6), libiosexec1 (>= 1.3.1), libgmp10
+Filename: debs/libmpfr6_4.1.0_iphoneos-arm64e.deb
+Size: 308410
+MD5sum: 54a835335cc90fea3885c9ac1d02c4ec
+SHA1: 70d4affc6815f9411fb2445ac8db43486147ac10
+SHA256: 9b368af8ca414bd64e2985d933e3de2b5d091a9253d19cb13058f4cdcdcce792
+SHA512: 89d4c1305b5f8d455613720a8554cf1d3567883d059b94e2a904502fb80de9f5480d45ad9a1f2168efcdc16d23012db48468a0d8620afa8c1d9ba89b4fa46449
+Homepage: https://www.mpfr.org
+Description: multiple precision floating-point computation
+ MPFR provides a library for multiple-precision floating-point computation
+ with correct rounding.  The computation is both efficient and has a
+ well-defined semantics. It copies the good ideas from the
+ ANSI/IEEE-754 standard for double-precision floating-point arithmetic
+ (53-bit mantissa).
+
+Package: libxar1
+Architecture: iphoneos-arm64e
+Version: 1.8.0.487.100.1-1
+Priority: optional
+Section: Libraries
+Maintainer: RootHide <RootHideDev@twitter>
+Installed-Size: 144
+Depends: roothide (>= 0.0.6), libiosexec1 (>= 1.3.1), libssl3
+Conflicts: xar (<< 1.8.0.487.100.1-1)
+Replaces: xar (<< 1.8.0.487.100.1-1)
+Filename: debs/libxar1_1.8.0.487.100.1-1_iphoneos-arm64e.deb
+Size: 52644
+MD5sum: df75b614363dc732ab03e954628e434b
+SHA1: f575e67e64c9662466b4c1ae45fc910c3ac3b43e
+SHA256: 1f716e79edd74863900cfbc669ca96f73acc3e3e8326757e0c556ab678035ed3
+SHA512: 53ecf32619d6aab270de57337b9b43f4275a7b12d56f7367d95ea5e745bc68caf36339637433589bc74c5579382bf8807f6070a3fba95e5f49666278f64d8209
+Homepage: https://mackyle.github.io/xar/
+Description: eXtensible ARchive format - dynamic library
+
 Package: netskao.wechatpurifications
 Architecture: iphoneos-arm64e
 Version: 2026.04
@@ -3968,6 +4323,78 @@ Author: Netskao
 Name: 微信净化 2026.04
 icon: https://TrollStoreX.Github.io/sileodepiction/WechatPure/icon.png
 SileoDepiction: https://TrollStoreX.Github.io/sileodepiction/WechatPure/js.json
+
+Package: plutil
+Architecture: iphoneos-arm64e
+Version: 0.2.2+2
+Section: System
+Maintainer: roothide <roothideDev@twitter>
+Installed-Size: 124
+Provides: com.bingner.plutil (= 0.2.2+2)
+Depends: roothide (>= 0.0.9), libiosexec1 (>= 1.3.1-2)
+Conflicts: com.ericasadun.utilities, com.bingner.plutil
+Filename: debs/plutil_0.2.2_2B2_iphoneos-arm64e.deb
+Size: 36034
+MD5sum: 29b14c28f831a7bb7437f8073e859d6e
+SHA1: 97a785b450605265a5071bd395da27a2aeeb27db
+SHA256: 8d3ef8261e260dfa4f55ca4a426dfe4d84d30af9b8d3714dae43ad3e6f7db2af
+SHA512: 5ed0701891b2ae357658b7750e068ff4c90abdaa842e0f0f7b39e58d3bcd240eda7fadba07a73ff3f4e787045b8761adf02e588817972de2fb3914a0b2346784
+Description: Utility for creating and editing Apple property list files.
+Author: Samuel Bingner
+
+Package: preferenceloader
+Architecture: iphoneos-arm64e
+Version: 2.2.8
+Section: System
+Maintainer: ProcursusTeam <support@procurs.us>
+Installed-Size: 340
+Depends: mobilesubstrate
+Filename: debs/preferenceloader_2.2.8_iphoneos-arm64e.deb
+Size: 39088
+MD5sum: 5cf84a7d1af03a7323389699d667245e
+SHA1: cc23eaa0656c8b6d22e888bccee5921ebbcc76ab
+SHA256: 6b8976fdfcd0401b0bab1a35a7257f6eb9aee37585169f631c3fe6877d033dd3
+SHA512: 550c42cea419eaa0e57d897c41ccfe2ebffca49ec8782e0dbcfe2058e8256c2dc6d762522f77b60a696306dfd0383f42b089ef1f32e6493e859ce1c84f59f9bf
+Description: load preferences in style
+Author: Dhinak G <dhinak@dhinak.net>
+Name: PreferenceLoader
+
+Package: re.frida.server
+Architecture: iphoneos-arm64e
+Version: 16.2.1
+Priority: optional
+Section: Development
+Maintainer: Ole André Vadla Ravnås <oleavr@nowsecure.com>
+Installed-Size: 60808
+Pre-Depends: rootless-compat (>= 0.9)
+Conflicts: re.frida.server64
+Filename: debs/re.frida.server_16.2.1_iphoneos-arm64e.deb
+Size: 34856392
+MD5sum: 4840e13525b13287ed3d3f41bd00669a
+SHA1: 01692e0bace53aad70ab3fbe3ec4dcbe257ca52e
+SHA256: cca25d9b866abeaa3042c466f056236ebb8ed860293edcb0a7f83939b01a8805
+SHA512: 66ca93dfb6bcf1066b20e4d9e8c771955a16f66aa3dd208a75580a6f58ae257d8695f1a1a12e16c0173bf57e5311977fd2d5ef1d24dadfccad3d38ee9cf1d5ff
+Homepage: https://frida.re/
+Description: Observe and reprogram running programs.
+Name: Frida
+Author: Frida Developers <oleavr@nowsecure.com>
+
+Package: rootless-compat
+Architecture: iphoneos-arm64e
+Version: 2.0
+Section: RootHide Patches
+Maintainer: roothide
+Installed-Size: 284
+Depends: com.roothide.patchloader (>= 0.0.4)
+Filename: debs/rootless-compat_2.0_iphoneos-arm64e.deb
+Size: 93350
+MD5sum: ace9ca2788db5d3ca79e3c61a8b14acf
+SHA1: f907460f814bd2f1b1cbe8df0a05d0b19fc5787d
+SHA256: 08cc5451a1b15dee7faab620c6a88d25b459762715e713dd01c94cad2de5d0b5
+SHA512: f0e7235eb5a9f660129f9ff3718440ae4c63b378fc2188755a165bd28db82d9be681838b82aed0fb487bc5c84d727ea30498a35a985d3a8a53d0906a43c0b9a2
+Description: Compat Layer for Rootless Tweaks
+Name: rootless-compat
+Author: roothide
 
 Package: wacljcr.batteryanalyzer
 Architecture: iphoneos-arm64
