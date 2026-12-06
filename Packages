@@ -1158,6 +1158,42 @@ Name: CopyVault（免授权）
 Author: SquidForce, Backup
 icon: https://huayuarc.github.io/icon/CopyVault@2x.png
 
+Package: com.bvn.niceios.rl
+Architecture: iphoneos-arm64e
+Version: 1.0.0
+Section: Tweaks
+Maintainer: BVN
+Installed-Size: 240
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: debs/com.bvn.niceios.rl-1.0.0-roothide.deb
+Size: 31684
+MD5sum: 8db4d15f5074f4ceffdd94c4748ab8e1
+SHA1: f7136f0962e68d65be280973c5f040ff87a8509f
+SHA256: ec67bcf34ed1fe139341c417c24bd49adb2ae417fa55a8086c30d356dc72a235
+SHA512: 57603a4614f3bf7f0bd5465bbd2181fe2b6e247c9c5f63e718dd097c68a10c935654f459c0a59ebf5aef69252aca2631c51f53bdec6b472be68903622f2b76cd
+Description: 离线授权nice状态栏、nice岛。NiceBarX iOS 15-17，NiceAperture，
+Name: NiceIOS VIP
+Author: BVN
+Icon: https://qi-ting-zhang.github.io/sileo/images/icon/nice.png
+
+Package: com.bvn.niceios.rl
+Architecture: iphoneos-arm64
+Version: 1.0.0
+Section: Tweaks
+Maintainer: BVN
+Installed-Size: 240
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: debs/com.bvn.niceios.rl-1.0.0-rootless.deb
+Size: 31628
+MD5sum: ca2cf489ccfe6dad6b3d549e86ab2b54
+SHA1: fa6f3c98694b3e81bae1168a5a6c1ec601227ee6
+SHA256: d8af97af0ba3a22ebeacd07ca9ab7339e0324b809b131aae2993b384707c88f9
+SHA512: 8776d6e34887198c3227a8028110dff5eec6f9897c586047aa99ac488f0ffdf65dd1b2972189b32925f3c31265c789443168237a234c21c92ddc25e982d93a75
+Description: 离线授权nice状态栏、nice岛。NiceBarX iOS 15-17，NiceAperture，
+Name: NiceIOS VIP
+Author: BVN
+Icon: https://qi-ting-zhang.github.io/sileo/images/icon/nice.png
+
 Package: com.bvn.squidforcecrack.rl
 Architecture: iphoneos-arm64e
 Version: 1.0.1-1
