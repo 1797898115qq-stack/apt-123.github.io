@@ -3147,6 +3147,25 @@ Description: File Manager for iPhone, iPad, iPod Touch. Supports iOS 15+. This v
 Name: Filza File Manager 64-bit
 Author: TIGI Software
 
+Package: com.tigisoftware.filza64bit
+Architecture: iphoneos-arm64e
+Version: 5.0.1-6
+Section: Utilities
+Maintainer: TIGI Software
+Installed-Size: 32472
+Depends: firmware (>= 15.0)
+Recommends: zip, tar
+Conflicts: com.tigisoftware.filza, com.tigisoftware.filza39
+Filename: debs/com.tigisoftware.filza64bit_5.0.1-6_iphoneos-arm64e.deb
+Size: 12411158
+MD5sum: b58a9c584b40fcec8c0c883b11b6a135
+SHA1: d4cf7c205d061bdd32560c1e78fba8fc99ade1cf
+SHA256: 63ec3ff8f23f30c8b8bd5af7628b78affc75b8f905872c096f6fb339aa7dce2f
+SHA512: bd2328add16dce464db4db408887d514c76a58fc4f43711ef8c70ad872201d99451bf24220d499b755b9fa96484b5a95c39db109f5b8c460459ffa6c80a70435
+Description: File Manager for iPhone, iPad, iPod Touch. Supports iOS 15+. This version only supports 64-bit devices
+Name: Filza File Manager 64-bit
+Author: TIGI Software
+
 Package: com.tlzypjy.douyinvirtualreward
 Architecture: iphoneos-arm64
 Version: 1.0
