@@ -807,6 +807,25 @@ Author: AnthoPak <anthopakdev@gmail.com>
 Name: Appaze 3
 Icon: https://img.chariz.cloud/icon/appaze3/icon@3x.png
 
+Package: com.axs.debpush
+Architecture: iphoneos-arm64
+Version: 5.2.0-9
+Section: Axs-Tweaks
+Maintainer: Axs
+Installed-Size: 592
+Depends: firmware (>= 15.0), dpkg
+Filename: debs/com.axs.debpush_5.2.0-9_iphoneos-arm64.deb
+Size: 118518
+MD5sum: 833d7ef53ade2bac0e9bcc0fe456332e
+SHA1: dcefd0d4aa8e108aadea24dc936a4281cc999020
+SHA256: 65bf46f8df5f575b82a9aed57fc166f0afb55ecc0fa3adde6caed1aef82520cd
+SHA512: 7beb6fe98025c8fb75e8503c7cf4d1047859808675c2b5fa3470ccf962510e0f5e946dd499b3f66598043935a3e0cd5f0ba51ae8995c5e7b66a3c7901f10d43d
+Description: 把本地 deb 生成 Sileo 源索引并推送到 GitHub 仓库，初次使用需要修复联网权限。
+Name: DebPush
+Author: Axs
+Icon: https://axs66.github.io/pro/icon/debpush.png
+Sileodepiction: https://axs66.github.io/pro/sileodepiction/debpush/js.json
+
 Package: com.axs.ios16dao.keygen
 Architecture: iphoneos-arm64
 Version: 1.0.0
@@ -3171,6 +3190,28 @@ Description: Rain的CPU性能与稳帧控制插件
 Tag: role::hacker, purpose::extension
 Name: Rain 的 Mhz（免授权）
 Author: Rain
+
+Package: com.repobvn.carbridge13-roothide
+Architecture: iphoneos-arm64e
+Version: 2.0.17K
+Section: Tweaks
+Maintainer: BvN Repo
+Installed-Size: 7176
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 13.0), preferenceloader, com.opa334.altlist (>= 1.0.10)
+Conflicts: com.leftyfl1p.carplay, com.eason.carplay, com.eason.carplay.ios11, com.cortex.carplayenable
+Filename: debs/com.repobvn.carbridge13-roothide_2.0.17K_iphoneos-arm64e.deb
+Size: 403148
+MD5sum: 834f9e11ca1d26c261c76cb3fa8d5d75
+SHA1: ae8c3dc532f5608eb6f292e36fb8f90e495e948f
+SHA256: f9d21fa7906230eb3afb274a39f339192e16012fcc953a1b0905991ed57e878e
+SHA512: 3971eba8434890aa04f01f2f1a6a749476dfcf04a4876606cac69fa8758fd6d1b1257970f1aae347ec8610afb4c1b1c66ecb9d9bb78c7a61630d20e3b054a1ff
+Description: Open any app in CarPlay!
+Name: CarBridge VH(Roothide)
+Author: leftyfl1p <carbridge@havoc.app>
+Icon: https://bvnrepo.xyz/icon/tinhchinh.png
+Depiction: https://bvnrepo999.github.io/infodeb/Html/CarBridge.html
+SileoDepiction: https://bvnrepo999.github.io/sileodepictions/CarBridge.json
 
 Package: com.roothide.lockdown
 Architecture: iphoneos-arm64e
@@ -5649,6 +5690,42 @@ SileoDepiction: https://repo.cypwn.xyz/sileo_depiction/3486
 Icon: https://repo.cypwn.xyz/packages/RemoteCompanion-Rootless/icon.png
 Name: 多功能快捷手势
 Author: Saihgupr
+
+Package: com.binglan.snapframe
+Architecture: iphoneos-arm64e
+Version: 1.0.0
+Section: Tweaks
+Maintainer: 冰蓝
+Installed-Size: 2376
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Recommends: com.opa334.ccsupport
+Filename: debs/全局水印Lite-RootHide.deb
+Size: 465540
+MD5sum: 441518bae2f9f726ca022933c014c58b
+SHA1: 40ee08c65878a95e9de4f800c02d8bfafe32eb57
+SHA256: 11e7c865d10991f04caba84f003a29768732916d120233130224c3de804d7de6
+SHA512: 4ca6d50e6a4c6e84bc3628ca9bef393c8f3e575469290863684a0dbc38cbbf19f7fe9ae30b7499f6e53fa232004cdc421f9664e65ba38332fd596980123ceaed
+Description: 全局水印纯净无授权版本
+Name: SnapFrame Lite
+Author: 冰蓝
+
+Package: com.binglan.snapframe
+Architecture: iphoneos-arm64
+Version: 1.0.0
+Section: Tweaks
+Maintainer: 冰蓝
+Installed-Size: 2392
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Recommends: com.opa334.ccsupport
+Filename: debs/全局水印Lite-RootLess.deb
+Size: 464276
+MD5sum: 0ef104dd58ed2180c6c4488cbf8d2186
+SHA1: 3dd2b6c7826e1e5437a3fd4c86aea4e04c0c20d4
+SHA256: 9d98dbb5f5a847a58c165ddc7039d62ba3cf98ef9f451ba7d494f3cadfaa684c
+SHA512: fb1b7252ca0a96d4db459c0d3077d5fc933a3c58f1def1b7e2efdf4200a0dbad08d03f092b0003ad7ff80d80cf9e46f5e7da23ac4b84bc3140a971dc0d3956f6
+Description: 全局水印纯净无授权版本
+Name: SnapFrame Lite
+Author: 冰蓝
 
 Package: com.iosrxwy.fanqiehehe
 Architecture: iphoneos-arm64
