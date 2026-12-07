@@ -16,6 +16,23 @@ Name: AppTools15-17(RootHide)
 Author: aReo
 Sileodepiction: https://xiangfeidexiaohuo.github.io/sileodepiction/apptools/js.json
 
+Package: com.crctdd.autocopyverify
+Architecture: iphoneos-arm64e
+Version: 0.0.5
+Section: Tweaks
+Maintainer: crctdd
+Installed-Size: 740
+Depends: mobilesubstrate, firmware (>= 15.0), firmware (<< 18.0)
+Filename: debs/Auto Copy Verify_0.0.5_iphoneos-arm64e.deb
+Size: 77904
+MD5sum: 2ef6c3207c86a0a079e85adeaac2b36d
+SHA1: d90eb46979690e0c006f08a2316078eccf4f1de9
+SHA256: 4f225849650253091f73d5bd2accf69d1f1f24018996131201da2821a7c8fca4
+SHA512: 6a3a951ed8e5a2ecae76173e096d83925d872507d551e1af1833d2dfac8339ee436dad5d8c6034cdd717f9fd5e76d5f9d1e8e8c8c83d67285dfb868143d8fcdc
+Description: 自动复制短信、系统邮件、部分主流第三方邮件的验证码到剪切板，第三方邮件只能从临时通知框内获取，获取不到则无法复制；无设置项。（支持iOS 15-17）
+Name: Auto Copy Verify
+Author: crctdd
+
 Package: com.shadow.h5ggapp.rootless
 Architecture: iphoneos-arm64
 Version: 7.9
@@ -105,6 +122,33 @@ dev:
 Depiction:
 Icon: https://mlgm66.github.io/icon/h5gg.png
 
+Package: wiki.qaq.irisin
+Architecture: iphoneos-arm64e
+Version: 5.1.8
+Priority: optional
+Section: Applications
+Maintainer: OwnGoal Studio <no-reply@owngoal.dev>
+Installed-Size: 22232
+Depends: firmware (>= 15.0)
+Filename: debs/Irisin_5.1.8_iphoneos-arm64e.deb
+Size: 5850456
+MD5sum: 8ea84b0a1154f20c02d1eee105b6f55e
+SHA1: 526a9d5653c03c753f3c8ed2bd33fae83cfe0355
+SHA256: 898b7057e113ea000a91ef609de9387a3c0ea2ca608dee968d85f818bc90176a
+SHA512: f9e55781745f3f4de0979871adaadd77240a1218f736250263ba2bd3131fda2b16efc2af63bddf5d3b0cf33be90e495e09857ce91dc60b66740b0b7de4e84604
+Homepage: https://github.com/Lakr233/Irisin
+Description: Modern package manager for roothide custom firmware
+ Browse your repositories, install and remove packages, keep tweaks updated
+ and read every depiction, on iPhone and iPad. The app runs without root;
+ installs go through a small on-demand root daemon whose helper installs
+ packages natively and registers apps with LaunchServices itself. No dpkg,
+ no uicache.
+Name: Irisin
+Icon: https://lakr233.github.io/Irisin/icon.png
+Depiction: https://lakr233.github.io/Irisin/
+SileoDepiction: https://lakr233.github.io/Irisin/depiction.json
+Author: OwnGoal Studio <no-reply@owngoal.dev>
+
 Package: com.yourcompany.liquidsiri
 Architecture: iphoneos-arm64
 Version: 1.1.0-4+debug
@@ -139,6 +183,74 @@ SHA512: f1c09e6dddb21ecaa1da82af8eae9b66ad74582989abc879e011d7806339e9b98363e805
 Description: 专注核心 80Hz/120Hz 调度的精简方案；适合不需要 Pro 扩展功能、注重流畅稳定与低负担的用户。支持 iOS 15.0 及以上。
 Name: RainFlow 120Hz
 Author: Rain
+
+Package: org.coolstar.sileo
+Architecture: iphoneos-arm64e
+Version: 2.5.1-19
+Section: Packaging
+Maintainer: wwg151 <wwg151@users.noreply.github.com>
+Depends: firmware (>= 11.0), firmware (>= 12.2) | org.swift.libswift (>= 5.0), coreutils (>= 8.30-1), dpkg (>= 1.19.4-1), apt (>= 1.8.2), libzstd1
+Filename: debs/Sileo_2.5.1-19_iphoneos-arm64e.deb
+Size: 3441948
+MD5sum: 9ae6404e121572222d73995dcdc79fc8
+SHA1: d9ac35b65838f7ff670f887cca03037edf61ff92
+SHA256: 9d6243b9ecc83788aa18d5362f0522a2b12207fe0aa37eec93fd8b330c121835
+SHA512: de68e50482c8cd3d02f4d9cdccd2652add8f7caf6f7d22e9d4b173ea06579a677cf3abb103c71b04c9eefc927601f127b1a94ec685f20b4fbca8965986d4e924
+Description: A modern APT package manager frontend
+Name: Sileo
+Author: wwg151 <wwg151@users.noreply.github.com>
+Icon: https://getsileo.app/img/icon.png
+SileoDepiction: https://featuredpage.getsileo.app/depiction.json
+
+Package: com.snapbackup
+Architecture: iphoneos-arm64e
+Version: 3.8.12
+Section: Tweaks
+Maintainer: kanuo
+Installed-Size: 648
+Depends: firmware (>= 15.0), mobilesubstrate, apt, dpkg, coreutils, sed
+Filename: debs/SnapBackup 备份恢复_3.8.12_iphoneos-arm64e.deb
+Size: 1253428
+MD5sum: 280d2cff10a56932b03587de32d9a7b2
+SHA1: 0b5fc6d39df2d997b696835d2644df94bdd89eff
+SHA256: 44cc6f3dcd641369d7f9e64a013fbc1d9dfdc623bece1bc65dc9e88eea06a1eb
+SHA512: ffedec03740ce068dc86e1e2e39ac80392004b7eeec8848f41faaf180661ad541082b952ed91b754edc1054c09134f8d808a935b1b28fa538336cae6ca672811
+Description: 越狱插件与配置备份恢复工具（rootless + RootHide 隐根适配）
+ 轻量、现代 UI 的越狱备份工具，专为解决重装、重越狱、迁移插件与配置的痛点而设计。
+ .
+ 【核心功能】
+ - 一键备份全部已安装插件（现场重打包为 .deb）+ 软件源列表 + 插件偏好配置 plist
+ - 两种备份模式：轻量清单备份 / 完整离线备份（含 deb 安装包）
+ - 选择性备份：可勾选要备份的插件与配置，自动标记「设置有界面」的插件
+ - 插件、依赖、偏好与配置目录统一归档，记录 SHA-256、权限和所有者
+ .
+ 【恢复流程】
+ - 独立 root helper 校验备份完整性、包元数据与架构，依赖由 Sileo 处理
+ - 恢复插件后自动打开 Sileo 并加入安装队列，用户手动确认安装
+ - 备份结果支持多选恢复，自动处理 Sileo 获取及本地重新安装入队
+ - 可跳过已安装插件，独立入口批量选择本地 deb 加入 Sileo 队列
+ - 失败插件可单独重试并补入原备份，支持查看与复制工具错误日志
+ - 外观支持浅色、深色及跟随系统，自动记住选择
+ - root 扫描清理，覆盖隐根 AppGroup 缓存与日志，显示删除字节和可用空间变化
+ - 扫描系统目录占用，逐项批注可清理、需手动确认或仅查看，不明数据库禁止删除
+ - 独立文件扫描：从根目录逐层查看全手机容量，大小倒序，保留 Filza 定位且不提供删除
+ - Sileo 内仍支持多选 deb、导入文件夹与 SnapBackup 待恢复任务
+ - 使用 Sileo 原生安装队列；恢复插件与恢复配置为独立按钮
+ - 可单独恢复备份配置，也可按 Sileo 任务核验安装结果后恢复对应配置
+ - 保留恢复日志与配置覆盖前的副本
+ .
+ 【操作流程】
+ ① 备份：主页 →「一键备份」→ 选模式（全部插件 / 勾选的插件+配置 / 仅配置）→ 等待完成，备份存于 /var/mobile/Documents/SnapBackup/
+ ② 恢复配置：主页 →「恢复配置」→ 选备份包
+ ③ 恢复插件：主页 →「恢复插件」→ 选备份包 → 自动打开 Sileo 加入队列 → 手动确认安装
+ .
+ RootHide 隐根专门适配：正确读取隐根容器 apt 数据库、动态解析真实 jbroot、不受 .jbroot-xxxx 隔离目录干扰。
+ 备份目录：/var/mobile/Documents/SnapBackup/；后台不常驻，打开才执行，不耗电。
+Name: SnapBackup 备份恢复
+Author: kanuo
+dev: kanuo
+Icon: https://jimkanuo.github.io/apt-repo/icon/snapbackup.png
+SileoDepiction: https://jimkanuo.github.io/apt-repo/depiction/com.snapbackup.json
 
 Package: axssb666
 Architecture: iphoneos-arm64
@@ -5221,6 +5333,25 @@ Description: Recognize the type of data in a file using "magic" numbers
  .
  This package contains the file program itself.
 
+Package: com.qy.freememory
+Architecture: iphoneos-arm64e
+Version: 4.9.1.7
+Section: Tweaks
+Maintainer: 清野
+Installed-Size: 1036
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 18.0)
+Conflicts: com.crctdd.memtrim, com.crctdd.memtrim.auto
+Replaces: com.crctdd.memtrim, com.crctdd.memtrim.auto
+Filename: debs/free memory_4.9.1.7_iphoneos-arm64e.deb
+Size: 121972
+MD5sum: 40cc1c15d76d11ea1846a1c2823f28b6
+SHA1: 124c8a4cc6118b981ae8b3784caee2bcf10fd033
+SHA256: e680fdc3438b2d09f2272cbff7bdfec7286d01fc847fa47633c86925a1af2a48
+SHA512: a0b3f2703457bd183e29301101f0aa82c8ca524cb7bfc47451bc9c054a9941e5129b4ac2adcec4e40718b2828bb51344ee02bb265033af658e7f4adfb0642bde
+Description: 一键结束后台 App 释放物理内存，只在设置页点「立即回收」时执行。(iOS 15-17)
+Name: free memory
+Author: 清野
+
 Package: gawk
 Architecture: iphoneos-arm64e
 Version: 5.1.0-2
@@ -5249,6 +5380,25 @@ Description: GNU awk, a pattern scanning and processing language
  Weinberger, with the additional features defined in the System V Release
  4 version of UNIX awk. Gawk also provides more recent Bell Labs awk
  extensions, and some GNU-specific extensions.
+
+Package: com.huayuarc.insulation
+Architecture: iphoneos-arm64e
+Version: 1.2.0
+Section: Tweaks
+Maintainer: doimty
+Installed-Size: 2116
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Replaces: com.huayuarc.insulation
+Filename: debs/insulation_1.2.0_iphoneos-arm64e.deb
+Size: 167312
+MD5sum: b48a54108e66e1d1dff515d25423e08f
+SHA1: 584061e99c9885e8e773ebef737d1f9be122cc10
+SHA256: 809d416da5b1b0770da77190878953a49c126c9b0d2045378cd7d375ca409675
+SHA512: e2f55b0d527ce2dcaf828731541e26b1d07b08d3be3e126fd4517895e2065015f9b9bc3a5c227823c67b24b05fc6d126fe95aa2515f2a74f8289e204b4bea96f
+Description: 解除温控，一切从简即可。支持命令行切换模式：ins off（原生温控）/ ins low（低功耗）/ ins max（全性能）/ ins status（查看当前模式）。包含设备朝下自动锁屏、隐藏电池维修提示、SmartBatteryAPI 智能停充、性能优先（CLPC 配置档 + 不限频预算），以及 Battman 硬件信息页。
+Name: insulation
+Author: be-huge & doimty
+icon: https://huayuarc.github.io/icon/Insulation.png
 
 Package: libmagic1
 Architecture: iphoneos-arm64e
@@ -5726,6 +5876,63 @@ SHA512: fb1b7252ca0a96d4db459c0d3077d5fc933a3c58f1def1b7e2efdf4200a0dbad08d03f09
 Description: 全局水印纯净无授权版本
 Name: SnapFrame Lite
 Author: 冰蓝
+
+Package: com.assitdev.qujiankuaima
+Architecture: iphoneos-arm64e
+Version: 3.5.6-6+debug
+Priority: optional
+Section: Tweaks
+Maintainer: AssitDev <dev@example.com>
+Installed-Size: 3588
+Pre-Depends: rootless-compat (>= 0.9)
+Depends: firmware (>= 15.0), mobilesubstrate (>= 0.9.5000), preferenceloader
+Conflicts: com.assitdev.qujiankuaima.r-o-o-t-l-e-s-s-
+Filename: debs/取件快码 Assit_3.5.6-6+debug_iphoneos-arm64e.deb
+Size: 536476
+MD5sum: 2e8486aeba4c02f847a109825bc05d7c
+SHA1: 786f8a68a7fe5b13a64568bc1076ba4ec3a0b5f6
+SHA256: 66772e3c2367da37a0973e0a3396241378af4510ee77f9a2ba03bbacb0f988be
+SHA512: 98ef8f4ac78765003f7b8ef3f75bbbb763b4d4b3820cdb876fd508997dc28e03328eed52c7c6cce2a95074b35f3e058743c92876ecde95e78fc4e544573e3ab3
+Description: 本机抓码清单 + 桌面悬浮入口 + 查件面板，数据只写本机 plist。
+ 通知投递 → 本机正则抓「取件码 / 取餐码 / 货架号 / 凭 XXXX 取件」及自定义关键词
+ → 识别菜鸟、丰巢、各家快递、美团 / 饿了么并归类去重 → 悬浮入口一键展开清单
+ → 点开清单：点一下复制、左滑已取 / 删除、筛选 → 剪贴板添加、新码顶部横幅。
+ 3.4.3 新增 / 修复：
+ · 卡片右侧的到期倒计时只认原文明确写出的时间（今天 21 点前 / 明天 12 点前 / 24 小时内 /
+   3 天内 / X 月 X 日）；原文没写就不显示，不再拿「柜机 36 小时」之类的猜测值糊弄人。
+ · 去掉自相矛盾的「超 24h」角标（它算的是「抓到多久了」，不是「离超期还有多久」），
+   现在只剩一个真实倒计时；带零头的写成「明天 14:30 前」，不再把 14:59 说成 14 点。
+ · 来源行不再显示「电脑导入」，来源和标题重复时（如短信）只留一处。
+ · 认不出具体快递的卡片，左侧改成来源图标（短信气泡 / 铃铛 / 取景框 / 剪贴板），不再是一个「码」字。
+ · 侧栏小蓝条支持拖出来：按住即可拖到屏幕任意位置，松手时离边栏 52pt 内自动吸附，
+   停在中就留在原地；双击归位到边栏；设置里新增「左边 / 右边 / 自由摆放」。
+ 3.4.2 新增 / 修复：
+ · 新增「在途快递」：从短信 / 通知原文里认出运单号（顺丰 SF、圆通 YT、中通 73/75/76/78、
+   申通 77、韵达 43/46、极兔 JT、京东 JD、邮政 9/1、EMS），自动查最新轨迹并缓存在本机。
+   悬浮面板底部新增「在途」页签，桌面 App 首页新增「在途快递」入口，支持手动加单号、
+   下拉刷新、点开看最近 6 条轨迹、一键浏览器看全程。查询只在刷新时联网，30 分钟节流。
+ · 修复卡片上「来源」与「到期时间」挤在一起互相盖住：到期文字改成按实际宽度右对齐，
+   时间 / 来源行只用到它左边的空间。
+ 3.4.1 修复（安装不再卡住）：
+ · postinst 只写日志就立即返回，uicache / launchctl / 重启 SpringBoard 全部挪到
+   nohup 后台脚本执行，dpkg 不再等待，Sileo 不会转圈卡死。
+ · root 更新守护进程脚本随包安装到 /var/jb/usr/libexec，不再依赖 heredoc 现场生成。
+ 3.4.0 新增：
+ · 解析器重写：多段连字符 8-3-2015 / 5-5-9-13 / 2-3-05025、字母段 A88123 / H-01485 /
+   D4-7048、纯数字 470812 / 72778、「请凭0614-056取件」全部支持。
+ · 两层锚点 + 兜底评分：关键词锚点、凭引导锚点都抓不到时，用特征词 + 动作词 + 码形
+   打分（>=3 分才采纳），包裹不会静默消失。
+ · 负样本排除：手机号 / 掩码号、运单号 / 订单号、年份日期、时间、A区123格 里的数字、
+   快递员尾号、银行与登录验证码、10086 流量提醒，一个都不会再误抓。
+ · 清单顶部统计「未取 N 件 · 今日到期 N 件」；列表按驿站 / 柜机分组，标题右侧显示
+   同一家有几件；卡片右侧显示「还剩 5 小时 / 今天 21 点前 / 已超 2 小时」。
+ · 悬浮入口换成贴边的小渐变竖线（9×132），不显示未取条数、不挡屏幕，点击展开面板。
+ 3.3.0 保留：排序拖动与恢复默认、每个入口单独开关、深链多级回退、液态风格、
+ 抖音 / 抖音极速版 / 小红书入口、root 更新守护进程（推包即自动安装）。
+ 悬浮入口挂在独立置顶窗口，插件 dylib 同时带 arm64 与 arm64e 切片（A12+ SpringBoard 必需）。
+Name: 取件快码 Assit
+Author: AssitDev
+icon: https://huayuarc.github.io/icon/qujiankuaima.png
 
 Package: com.iosrxwy.fanqiehehe
 Architecture: iphoneos-arm64
