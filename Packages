@@ -1541,6 +1541,46 @@ Name: AppTools15-17(RootHide)
 Author: aReo
 Sileodepiction: https://xiangfeidexiaohuo.github.io/sileodepiction/apptools/js.json
 
+Package: com.doimty.insulation
+Architecture: iphoneos-arm64
+Version: 0.1.43.3
+Section: Tweaks
+Maintainer: doimty
+Installed-Size: 864
+Provides: com.be-huge.insulation
+Depends: firmware (>= 15.0), mobilesubstrate (>= 0.9.5000), preferenceloader
+Conflicts: com.be-huge.insulation
+Replaces: com.be-huge.insulation
+Filename: debs/com.doimty.insulation_0.1.43.3_iphoneos-arm64.deb
+Size: 89142
+MD5sum: 5e023e2ea19c0f4d9e98341a781cc6a9
+SHA1: d78c908b4d7f43f64d3c7bd21a37cba07e30585e
+SHA256: 6fb39055defb001f58f24b780bfd30976e87c90a3aea3ebd9e1d57344b76bc88
+SHA512: db531592508bb849b80e8bdd4c4f4bc79bd733af5bcd0a013a8c6e303745d09654f96de0468b951ddda3afe35e4ffa70dc5a5d2224c222b4d7afd98f595bc18e
+Description: 解除温控，一切从简即可。支持命令行切换模式：ins off（原生温控）/ ins low（低功耗）/ ins max（全性能）/ ins status（查看当前模式）
+Name: insulation
+Author: be-huge & doimty
+
+Package: com.doimty.insulation
+Architecture: iphoneos-arm64e
+Version: 0.1.43.3
+Section: Tweaks
+Maintainer: doimty
+Installed-Size: 864
+Provides: com.be-huge.insulation
+Depends: firmware (>= 15.0), mobilesubstrate (>= 0.9.5000), preferenceloader
+Conflicts: com.be-huge.insulation
+Replaces: com.be-huge.insulation
+Filename: debs/com.doimty.insulation_0.1.43.3_iphoneos-arm64e.deb
+Size: 87180
+MD5sum: 290e936b63072a47f916f8a6fbdac2b1
+SHA1: 294378e91975d5b9e3d72aad1894a87cb1b19fad
+SHA256: 0f91cecc05b7d80e9e7ac6bf50f0cbba05d81640d4b3400c3ff58bda02922a29
+SHA512: 776650b3cb72bf6ad0ffde388bac9f931d30bdee5582db900c2a7c77d28a0e5a83efd0f665ae8f2791800116a8b3035e55dbf9afa7a788ef18e33d5c8c78bdab
+Description: 解除温控，一切从简即可。支持命令行切换模式：ins off（原生温控）/ ins low（低功耗）/ ins max（全性能）/ ins status（查看当前模式）
+Name: insulation
+Author: be-huge & doimty
+
 Package: com.duckduck.randomapp
 Architecture: iphoneos-arm64
 Version: 1.0.0
@@ -3185,6 +3225,48 @@ MD5sum: b4722f7c6b26a29feae2a0480aa84b0e
 SHA1: 60c6971a91faf16d9689ccde810a0ec6928a0214
 SHA256: 2048689e6f280442912d4eeb9482c8cf84d5d3e35fc8704cbd1b077f62054f06
 SHA512: 9aac94a997b20809ca8c6dbb3abc67be802b594ca223b143b8d8dcec0e8290528a2c9d693439b7e5a3d21c9c841b1db44e7332ebfd23743c281f5dd36c352482
+Description: 三种模式一键切换的智能温控管理。 智能：游戏高性能、应用低频率、桌面原生、滑动提速、熄屏省电； 低功耗：全局省电，可放行个别应用； 性能模式：全局高性能，可单独压低指定应用； 每个应用可单独设置档位。
+Name: CPU智能温控(iOS16/17)
+Author: qq391160
+Icon: https://qq391160.github.io/repo/icons/thermal.png
+
+Package: com.qq391160.cpucore
+Architecture: iphoneos-arm64
+Version: 2.1.2
+Priority: optional
+Section: Tweaks
+Maintainer: qq391160
+Installed-Size: 4444
+Depends: firmware (>= 16.0)
+Conflicts: com.huayuarc.cputhermal, com.huayuarc.cputhermalpro, com.qq391160.cpusentry
+Replaces: com.huayuarc.cputhermal, com.huayuarc.cputhermalpro, com.qq391160.cpusentry
+Filename: debs/com.qq391160.cpucore_2.1.2_iphoneos-arm64.deb
+Size: 682914
+MD5sum: 38fa409b368ad2063028006ac276f9d7
+SHA1: 2d53557892c93d1ebc8a1bda3cc8b4aad7048160
+SHA256: 42300d2a3079d9a1e71e46f5b0dabe215ae43d91d909bf68abab9cc4c05dc4c9
+SHA512: 492c27226462f608361b5584067153225ca5c1b837c9d38e8bc9bd2c363430abb0c87100d42c86ddaf1af0eb98572763ac9358a4c6792a913fc477a7ff4f3bdd
+Description: 三种模式一键切换的智能温控管理。 智能：游戏高性能、应用低频率、桌面原生、滑动提速、熄屏省电； 低功耗：全局省电，可放行个别应用； 性能模式：全局高性能，可单独压低指定应用； 每个应用可单独设置档位。
+Name: CPU智能温控(iOS16/17)
+Author: qq391160
+Icon: https://qq391160.github.io/repo/icons/thermal.png
+
+Package: com.qq391160.cpucore
+Architecture: iphoneos-arm64e
+Version: 2.1.2
+Priority: optional
+Section: Tweaks
+Maintainer: qq391160
+Installed-Size: 4716
+Depends: firmware (>= 16.0)
+Conflicts: com.huayuarc.cputhermal, com.huayuarc.cputhermalpro, com.qq391160.cpusentry
+Replaces: com.huayuarc.cputhermal, com.huayuarc.cputhermalpro, com.qq391160.cpusentry
+Filename: debs/com.qq391160.cpucore_2.1.2_iphoneos-arm64e.deb
+Size: 751036
+MD5sum: ba7242a8cdb9e4384a19198fc3102192
+SHA1: bf47487d37842cefdf6c3967ae70f849c0d51fed
+SHA256: d537c61b2812338cb74dfd57430cb196fad0464d60a7c6b44969490abd8c7c6e
+SHA512: a9c22270802616ac312fc9cc9f9330e2ccf1ac5b0b05936a5b178d97ec9e9e5ddf634065cce45c7726994ab4cbd9bb8894e8d1a91b5d1ebd6b0dd901848308c1
 Description: 三种模式一键切换的智能温控管理。 智能：游戏高性能、应用低频率、桌面原生、滑动提速、熄屏省电； 低功耗：全局省电，可放行个别应用； 性能模式：全局高性能，可单独压低指定应用； 每个应用可单独设置档位。
 Name: CPU智能温控(iOS16/17)
 Author: qq391160
@@ -5504,6 +5586,48 @@ Author: lzsxcl
 Depiction: https://lzsxcl.github.io/repo/depictions/?p=xc.lzsxcl.o2
 Sileodepiction: https://lzsxcl.github.io/repo/sileodepictions/xc.lzsxcl.o2/depiction.json
 Icon: http://cdn.share.lzsxcl.cc/Tweak/o2Pro.jpg
+
+Package: org.coolstar.libhooker-configurator
+Architecture: iphoneos-arm64e
+Version: 1.5.1
+Priority: optional
+Section: Tweaks
+Maintainer: RootHide addon maintainers
+Depends: firmware (>= 15.0), firmware (<< 18.0), roothide, org.coolstar.libhooker (>= 1.6.9-23)
+Filename: debs/org.coolstar.libhooker-configurator_1.5.1_iphoneos-arm64e.deb
+Size: 299176
+MD5sum: 57dd01caec0bf86aaf84252184cbb07e
+SHA1: 27ba9ec0ad412884b934f6e85a641d06a35b58bd
+SHA256: 864115930d630ed0afb127a81b51b0fd662406e684a93c3034dad9ab281f1fbf
+SHA512: 557f4c15be4cf959a54f06cc4af6ebc0c13dccad331d1d6ea923b66b3265e18e83faa90daaf1da6d559b2ea807a5bdb5f91c311ce76db3058ce913dccdf8ca34
+Description: Optional process and tweak configuration for libhooker on RootHide Procursus.
+ This product includes software developed by CoolStar.
+ Licensed for the Procursus bootstrap only.
+Name: libhooker Configurator
+Author: CoolStar
+
+Package: org.coolstar.libhooker
+Architecture: iphoneos-arm64e
+Version: 1.6.9-27
+Priority: optional
+Section: Tweak Injection
+Maintainer: libhooker roothide port contributors
+Installed-Size: 580
+Provides: ellekit (= 1.2-3), mobilesubstrate (= 99)
+Depends: firmware (>= 15.0), firmware (<< 18.0), roothide
+Conflicts: ellekit, mobilesubstrate, com.ex.substitute, science.xnu.substitute, com.saurik.substrate.safemode
+Replaces: ellekit, mobilesubstrate, com.ex.libsubstitute
+Filename: debs/org.coolstar.libhooker_1.6.9-27_iphoneos-arm64e.deb
+Size: 53010
+MD5sum: 28b69e50207e59c4bebee570801c4acd
+SHA1: a31e87503ab001ca7a34219404c5bc3e50b49dfe
+SHA256: ec8caa1b38ad8924c34e24ebea830f6b13fd4b2c25250584104734944a966e59
+SHA512: 3cad518405b011c27d1e18723f1925d8d414b5c86ee482811e2238a4e2e05b4f44073dadd5d4e7c279e98db5fc48a59d669401a0b9e1fdcef73ea450e93e6c1b
+Description: libhooker engine, tweak loader and safe mode for iOS 15+ roothide
+Name: libhooker
+Author: CoolStar and contributors
+Icon: https://apt.002599.xyz/web/icon/org.coolstar.libhooker.png
+SileoDepiction: https://apt.002599.xyz/web/org.coolstar.libhooker
 
 Package: org.mlgm.sileo
 Architecture: iphoneos-arm64e
