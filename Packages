@@ -5374,6 +5374,24 @@ Name: 我的语音
 Author: yzdmm2024
 
 Package: com.zengniu.splitview
+Architecture: iphoneos-arm64e
+Version: 0.1.0~alpha61
+Section: Tweaks
+Maintainer: ZengNiu
+Installed-Size: 528
+Depends: firmware (>= 16.0), mobilesubstrate, preferenceloader
+Filename: debs/com.zengniu.splitview_0.1.0~alpha61_iphoneos-arm64e.deb
+Size: 180188
+MD5sum: 8beaeaff57ff6f41f8a827fe3c4615e7
+SHA1: bbf5a71ff47cd49a32ec7423387f80d9e0cd62f2
+SHA256: 94d3dff7bc446c2ee820226829bfeb5a2a2a01fdacfe34e8f26af3a1b1fbb89e
+SHA512: 44152018a7e1278bbde7ed415f5f4ee30341d45eec4607254308b13ac1d77fed1fa7959167b7991b95e61991f392afc1d41d7ab213b674a94d153f243378b57c
+Description: Experimental live app windows with Home Screen icon gestures and basic docking.
+Name: 曾牛-分屏🐮
+Icon: https://owngoal-dev.github.io/Apelin/icons/wiki.qaq.apelin.dev.tweak.png
+Author: ZengNiu
+
+Package: com.zengniu.splitview
 Architecture: iphoneos-arm64
 Version: 0.7.66
 Section: Tweaks
@@ -5387,6 +5405,42 @@ SHA1: b4903888f9b39f92288356816ae7455f8d6e4844
 SHA256: a29f7d1063fb8509e1a62e458ae8cd0c13d31f3f33530782a7f624026dda7221
 SHA512: 0738590a84dbf9b73aa3ebdb7f828edfe259d3aa92bc120e9bbaf985e8e977bf46fef6d0de0164926156cb4b1c55ab5e8fde30b1ec6a11a0c8467bfe9775cc6f
 Description: Experimental live app windows with Home Screen icon gestures and basic docking.
+Name: 曾牛-分屏🐮
+Icon: https://ys8smjzty4-dot.github.io/ZengNiupackages/depictions/com.zengniu.splitview/icon.png
+Author: ZengNiu
+
+Package: com.zengniu.splitview
+Architecture: iphoneos-arm64
+Version: 5.4.8
+Section: Tweaks
+Maintainer: ZengNiu
+Installed-Size: 6766
+Depends: firmware (>= 16.0), mobilesubstrate, preferenceloader
+Filename: debs/com.zengniu.splitview_5.4.8_iphoneos-arm64.deb
+Size: 2588096
+MD5sum: 5f857a289e55eeeb56098bbfaea77068
+SHA1: f2d1ce5b910f9233f3fee30375bdc5986262227a
+SHA256: 7cfd06fb4bd6d2e82ec2342a4e825d1db1d23deead1d5f34e25816f0936082ef
+SHA512: 214027c3263784dd98606f48f127fc39b2fc7f50d066c986205d00d0801465be0879db252efc6d2a8d56aa87a2d66f0e03a93473a46ae4b795a01375e9afdfed
+Description: 曾牛分屏：实时 App 小窗、多任务与手势控制。
+Name: 曾牛-分屏🐮
+Icon: https://ys8smjzty4-dot.github.io/ZengNiupackages/depictions/com.zengniu.splitview/icon.png
+Author: ZengNiu
+
+Package: com.zengniu.splitview
+Architecture: iphoneos-arm64e
+Version: 5.4.8
+Section: Tweaks
+Maintainer: ZengNiu
+Installed-Size: 3437
+Depends: firmware (>= 16.0), mobilesubstrate, preferenceloader
+Filename: debs/com.zengniu.splitview_5.4.8_iphoneos-arm64e.deb
+Size: 1367464
+MD5sum: 075a1a63685a8fb11956f6068d81f18c
+SHA1: 473f0693ee74e0f2e28d5861f01fe8d38de52b6b
+SHA256: 3a75fedb551bc64f5305ec96963b514def7829a695d3d991601605fa28acbead
+SHA512: 818b166de1be50dfab8ad9c62b7344bf1e753b869ceb4d6e69e7fd8e792a1b7705dfff6ca891f5ec0254ca56f2fcb76d1e1c7f3452b173b2fe6b7219087c3b31
+Description: 曾牛分屏：实时 App 小窗、多任务与手势控制。
 Name: 曾牛-分屏🐮
 Icon: https://ys8smjzty4-dot.github.io/ZengNiupackages/depictions/com.zengniu.splitview/icon.png
 Author: ZengNiu
@@ -5602,6 +5656,55 @@ SHA256: 1f716e79edd74863900cfbc669ca96f73acc3e3e8326757e0c556ab678035ed3
 SHA512: 53ecf32619d6aab270de57337b9b43f4275a7b12d56f7367d95ea5e745bc68caf36339637433589bc74c5579382bf8807f6070a3fba95e5f49666278f64d8209
 Homepage: https://mackyle.github.io/xar/
 Description: eXtensible ARchive format - dynamic library
+
+Package: local.zengniu.strawberry
+Architecture: iphoneos-arm64e
+Version: 0.0.12
+Section: Tweaks
+Maintainer: ZengNiu
+Depends: ellekit, preferenceloader
+Filename: debs/local.zengniu.strawberry_0.0.12_iphoneos-arm64e.deb
+Size: 70208
+MD5sum: 9bd9efc30b995d44e56c02de92cb7368
+SHA1: bb6f5c8deb815d3e2085b0f7e83b014ea43054e1
+SHA256: 00410a9d80146cfde2784db6ebe56052c177d472e1e7ccde89a063a967001615
+SHA512: 210da145a85feffd0cd45508661122ce4a4ed2666147cea938be42ea720d1e4364074318fffb435bd922795abb9b5febbf1c1d7e770ed699879c9cbf415b3537
+Description: iOS 15–16 内存与温度悬浮窗；独立传感器开关、横排分隔、触摸穿透、旋转定位与本地授权。
+Name: 曾牛 - 悬浮窗🐮
+
+Package: local.zengniu.strawberry
+Architecture: iphoneos-arm64
+Version: 0.0.7
+Section: Tweaks
+Maintainer: 曾牛牛
+Installed-Size: 463
+Depends: firmware (>= 16.0), mobilesubstrate, preferenceloader
+Filename: debs/local.zengniu.strawberry_0.0.7_iphoneos-arm64.deb
+Size: 45990
+MD5sum: 95ecf64532fbfd3ae171c9eb22567672
+SHA1: 66064b7777fe962c59974efced2b8dff9fa31624
+SHA256: 8e38e904478823fdfdba1a0d3d017402b5d446e60da85d924482174073f49dc2
+SHA512: 20870a85a5c1ca9d7bfdcbf1994d9e8444ba682de73b07c122149be88cc12be0dfe8f940eece2a2b6a6ac93cfa49a86cafa4ba0a5ba510c819832f78931e3c1d
+Description: 内存悬浮窗 + 授权管理插件，iOS 17 风格 UI
+Name: 曾牛-悬浮窗🐮
+Author: 曾牛牛
+
+Package: local.zengniu.strawberry
+Architecture: iphoneos-arm64e
+Version: 0.0.7
+Section: Tweaks
+Maintainer: 曾牛牛
+Installed-Size: 221
+Depends: firmware (>= 16.0), mobilesubstrate, preferenceloader
+Filename: debs/local.zengniu.strawberry_0.0.7_iphoneos-arm64e.deb
+Size: 35452
+MD5sum: d9fa49fadd1eb3d73eed397eb590768c
+SHA1: 79b996b068cc2456a4a7cf4e8b9e40beffa5800a
+SHA256: 5d7c6d3cb59c2c92c209796594e15e489fac21241870ca4676cfcf410112510e
+SHA512: 07b1bec5ce99eeda130a89694b446f10939b3ca18c07466ffc7adb28b98bfe94b1c3dd676adc0287735a3834670ac9618741e694932d26c790a8e93d0d484970
+Description: 内存悬浮窗 + 授权管理插件，iOS 17 风格 UI
+Name: 曾牛-悬浮窗🐮
+Author: 曾牛牛
 
 Package: netskao.wechatpurifications
 Architecture: iphoneos-arm64e
