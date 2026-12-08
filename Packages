@@ -5913,6 +5913,29 @@ Author: CoolStar and contributors
 Icon: https://apt.002599.xyz/web/icon/org.coolstar.libhooker.png
 SileoDepiction: https://apt.002599.xyz/web/org.coolstar.libhooker
 
+Package: org.coolstar.sileo
+Architecture: iphoneos-arm64e
+Version: 2.5.1-17
+Section: Packaging
+Maintainer: wwg151 <wwg151@users.noreply.github.com>
+Depends: firmware (>= 11.0), firmware(>=12.2) | org.swift.libswift (>=5.0), coreutils (>= 8.30-1), dpkg (>= 1.19.4-1), apt (>= 1.8.2), libzstd1
+Filename: debs/org.coolstar.sileo_2.5.1-17_iphoneos-arm64e.deb
+Size: 3509592
+MD5sum: d37800abc8c249483104c7d7df7bfbda
+SHA1: e83150b68919e1bbedbc7a259e56bd711a67a576
+SHA256: 5c951c5588459d9dec97bf6e193c52808cd59dc5c80d8966ea963786b93d7dcb
+SHA512: 28ad909c80e7670999099ef5c3084cffaae0c69c2b7fb4d48ec435de6e56c058e2a34754863c7c6ce0a7746cba0af034fc00d8e1d26a932bfa6a9c002baab9e3
+Description: Sileo 增强版 2.5.1-17，现代化 APT 包管理前端，用于浏览、搜索、安装与管理越狱插件与系统包。
+  【说明】
+  - 包名 org.coolstar.sileo 保持不变，安装后直接覆盖/升级原 Sileo，桌面图标与应用数据保留
+  - 架构 iphoneos-arm64e，仅支持 A12 及以上机型与 arm64e 无根（palera1n rootless / Dopamine 等）环境
+  - 依赖 apt / dpkg / coreutils / libzstd1 等，未做改动，安装时由 Sileo 自行补齐
+  - 已内置简体中文界面
+Name: Sileo（增强版）
+Author: wwg151 <wwg151@users.noreply.github.com>
+Icon: https://getsileo.app/img/icon.png
+SileoDepiction: https://tlzypjy.github.io/jb-repo/depictions/org.coolstar.sileo.json
+
 Package: org.mlgm.sileo
 Architecture: iphoneos-arm64e
 Version: 2.5.1-22
@@ -6272,6 +6295,34 @@ Description: 底部右侧上滑唤出快捷操作面板，按钮、手势、实�
   【使用说明】
   - 设置路径：设置 → swipedeck 快捷助手
   - 从屏幕底部右侧上滑即可唤出面板，首次使用建议先在「面板配置」里调整触发区域
+  - 支持 iOS 15.0 及以上，arm64 无根环境
+Name: swipedeck-快捷助手（免授权）
+Author: zooah212
+Icon: https://repo.cypwn.xyz/packages/SwipeDeck-Rootless/icon.png
+SileoDepiction: https://tlzypjy.github.io/jb-repo/depictions/xyz.cypwn.swipedeck.json
+
+Package: xyz.cypwn.swipedeck
+Architecture: iphoneos-arm64
+Version: 0.6.8-26k
+Section: 实用工具
+Maintainer: CyPwn
+Filename: debs/xyz.cypwn.swipedeck_0.6.8-26k_iphoneos-arm64.deb
+Size: 2548644
+MD5sum: dd4e6bfa020577224985815ea386d2ff
+SHA1: 34fd102429e9712c30137da405fe626fa4a3a3e1
+SHA256: 41d4f5ded5707a8d0cf64c86aeaa469482c671b9d33ea0cb13602ecdb74ef594
+SHA512: 26fc81cc7fadd16a765ee4e6185b009bf99c24c875297c70025c8b8973dbe93f95dfb7978b30aa2d7a931a2597a5cb397625676940f6b3b4a7729807cb257c31
+Description: 底部右侧上滑唤出快捷操作面板，按钮、手势、实体键全可自定义；本版新增中文界面与来电接听扬声器按钮。
+  【核心功能】
+  - 快捷面板：自定义按钮（Respring、微信/支付宝付款、锁屏、计算器、常用 App），可设触发区域、唤起方式、锁屏禁用
+  - 面板外观：深色/玻璃/GlassPro 三种主题，渐变预设、背景图或背景视频与背景音、圆角、高度、布局、动画时长与音效均可调
+  - 区域手势：状态栏左右、屏幕中区与底区、桌面与锁屏的双击/三击/长按，双指三指长按、捏合、图标滑动、摇一摇
+  - 实体键：电源键、静音键、音量上下键、Action 按钮、AirPods 按压，支持单击/双击/三击/长按分别绑定
+  - 增强功能：来电接听并自动开扬声器、截图隐藏状态栏、屏蔽截图检测、跳过照片删除确认、无限照片缩放、关闭快门声、全屏相机、OLED 黑键盘、杜绝第三方 App 自建相册、下拉清空通知中心、面板宠物、节日烟花、VPN 指示
+  - 定时任务、事件监听、配置备份与恢复
+  【使用说明】
+  - 设置路径：设置 → swipedeck 快捷助手（本版已内置简体中文）
+  - 从屏幕底部右侧上滑唤出面板，建议先在「面板配置」里确认触发区域
   - 支持 iOS 15.0 及以上，arm64 无根环境
 Name: swipedeck-快捷助手（免授权）
 Author: zooah212
