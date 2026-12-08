@@ -9,8 +9,8 @@ Description: 牛马源
 Support: https://1797898115qq-stack.github.io/apt-123.github.io/
 Icon: https://1797898115qq-stack.github.io/apt-123.github.io/CydiaIcon.png
 MD5Sum:
- c86e65db5bbc983272ee25d49aa2ea78  358327 Packages
- 07c558a265fba8a445c8ebd7ff01f02f  117094 Packages.gz
+ 0842fbe40caa7a48813c6c40d0ea0ec5  363469 Packages
+ 6c365b65027e85dc5e6c86ddd7a9e4f1  118903 Packages.gz
 SHA256:
- 5a5f7c02472d53bf37abbedc76d020b1828562dd2e75c5bd9f690e53a96cb3fa  358327 Packages
- 24b89449cd4d291f4c1982225036e19f1526425a81c3cdf00f2a5d0ac0c5691b  117094 Packages.gz
+ 701e3c5ac094a77a0f5791b85f7ad4cc6e50b9b801e6fc719103df34a8d6b1e6  363469 Packages
+ c2c7a8a86e642ff3c0f6de5c203f4ff758def6aecdd1c1661924c7d0b585bfe5  118903 Packages.gz
