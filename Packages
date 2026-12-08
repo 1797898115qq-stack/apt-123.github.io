@@ -149,6 +149,23 @@ Depiction: https://lakr233.github.io/Irisin/
 SileoDepiction: https://lakr233.github.io/Irisin/depiction.json
 Author: OwnGoal Studio <no-reply@owngoal.dev>
 
+Package: com.tiao.linearitycurvecrack
+Architecture: iphoneos-arm64
+Version: 1.1-1
+Section: Tiao-Cracks
+Maintainer: Tiao
+Installed-Size: 88
+Depends: firmware (>= 15.0), mobilesubstrate
+Filename: debs/LinearityCurveCrack.1.1-1.deb
+Size: 18364
+MD5sum: 81f22d274ba5a4ee44ef431ee978b23d
+SHA1: 6615b3b2210c733750314f0d121c22aa62758ac1
+SHA256: 0f20889dad589a9da5ee237108991ff3088c36b0404e9cee7a4efe365e96a647
+SHA512: 8dae81f4c6cc19044acf7b79a567d96508bd9e84ae398466b2f3c5940d1112cc0673402b310ebb6ad89be70dba79b235af378a476ee0431232cd137246b01bff
+Description: LinearityCurveCrack
+Author: Tiao
+Name: LinearityCurve Crack
+
 Package: com.yourcompany.liquidsiri
 Architecture: iphoneos-arm64
 Version: 1.1.0-4+debug
@@ -1147,6 +1164,41 @@ Author: A
 Icon: https://axs66.github.io/repo/icon/wechat.png
 Sileodepiction: https://axs66.github.io/repo/sileodepiction/yuanjiao/js.json
 
+Package: com.be-huge.floating-view
+Architecture: iphoneos-arm64
+Version: 1.6.0-6
+Section: Tweaks
+Maintainer: be-huge
+Installed-Size: 3360
+Depends: dev.theos.orion (>= 1.0.0), firmware (>= 12.2)
+Filename: debs/com.be-huge.floating-view_1.6.0-6_iphoneos-arm64.deb
+Size: 660352
+MD5sum: e91f85d6bdbbc1935353dd63d6500c1e
+SHA1: 28efee7dd0ca595d676e8291e2fdee8e2c0cab7d
+SHA256: 3b0aeb4f465e13dc077ca06c5c04ee5437b3a1cbbd048b3fede84183bb40fa71
+SHA512: c68b2e841a1f5c3279987d6855d9a24c3701b6b6ea7fc54766efce31368bd98f227b870c0fc10ad375d2604e97c5742a805b654de1864b5b4531cc0a76174e68
+Description: 分屏，不必太复杂，一切从简即可。
+Name: floatingView
+Author: be-huge
+
+Package: com.be-huge.floating-view
+Architecture: iphoneos-arm64e
+Version: 1.6.0-6
+Section: Tweaks
+Maintainer: be-huge
+Installed-Size: 3360
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: dev.theos.orion (>= 1.0.0), firmware (>= 12.2)
+Filename: debs/com.be-huge.floating-view_1.6.0-6_iphoneos-arm64e.deb
+Size: 1771730
+MD5sum: cba48e5bea1e58f68bdb28b3b73e4c23
+SHA1: 0036b0f68922138498230c48df959572383a651a
+SHA256: 7ebdbc67e7d398d824996928358c051d29eb5085e61865b96d23b52dde23fab4
+SHA512: 322ff4730dd8bbf49b69482acb7e879f91152014479be52dde52af955f1d2569c0314b9f8e64582d66c50220b84d4fbf7ecbb0af6df6902c701862fa94eeb783
+Description: 分屏，不必太复杂，一切从简即可。
+Name: floatingView
+Author: be-huge
+
 Package: com.binglan.ccprimex.roothide
 Architecture: iphoneos-arm64e
 Version: 9.9.9
@@ -1240,6 +1292,40 @@ Description: 灵动岛背景？
 Name: 冰蓝灵动岛背景（免授权）
 author: 冰蓝
 
+Package: com.binglan.dynamicfx
+Architecture: iphoneos-arm64
+Version: 1.0.8
+Section: Tweaks
+Maintainer: 冰蓝
+Installed-Size: 676
+Depends: mobilesubstrate, preferenceloader, firmware (>= 16.0)
+Filename: debs/com.binglan.dynamicfx_1.0.8_iphoneos-arm64.deb
+Size: 107810
+MD5sum: 45fd72f48cf3414c1cce5e1160a20b25
+SHA1: d54cfb8ebeb9906d623810ade5c4b3fe3935a4fd
+SHA256: 21db1e66fdfbe68dee2380a783b9be280a178b63cf226423c88aa8b55eef7169
+SHA512: 004ae6dab1e722f8b1e2efa67b0551a273877e8ee74f626c3f1426bd20366a6251bfbcbc4d3b0df57aa4d5af156c29800994b7f755b6a986171134b3fccde9bb
+Description: 视频岛纯净无授权版
+Name: DynamicFX
+Author: 冰蓝
+
+Package: com.binglan.dynamicfx
+Architecture: iphoneos-arm64e
+Version: 1.0.8
+Section: Tweaks
+Maintainer: 冰蓝
+Installed-Size: 676
+Depends: mobilesubstrate, preferenceloader, firmware (>= 16.0)
+Filename: debs/com.binglan.dynamicfx_1.0.8_iphoneos-arm64e.deb
+Size: 107958
+MD5sum: b92acb6ad8ba22762b92fd9c5f4863d4
+SHA1: de24c69c7f511fae1f25c578da832bcaaf5fa2fe
+SHA256: fc8c23d3a1c473f8e5a434790252994935f3e97c63a540359535b3771a6b1018
+SHA512: 4793d8d424dd0c0df7ab5a1e66a562c016ce771ca11c4fcc89f5c0f419ad575f4fdb69486ec0934bc84d982a9a55c385f8a0d86e254329dab57df26f3ba329cb
+Description: 视频岛纯净无授权版
+Name: DynamicFX
+Author: 冰蓝
+
 Package: com.binglan.kongzhidiy
 Architecture: iphoneos-arm64
 Version: 2.3.6-end
@@ -1276,6 +1362,76 @@ Description: 控制中心中心美化？
 Name: CCPrimeX
 Author: binglan
 icon: https://huayuarc.github.io/icon/binglanKongzhi.png
+
+Package: com.binglan.kongzhidiy
+Architecture: iphoneos-arm64
+Version: 9.9.9
+Section: Tweaks
+Maintainer: binglan
+Installed-Size: 3780
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), com.opa334.ccsupport
+Filename: debs/com.binglan.kongzhidiy_9.9.9_iphoneos-arm64.deb
+Size: 510872
+MD5sum: ca3f7ee0bec01c3a76e8ea46aa3cf906
+SHA1: 81845e5a5c63e4f9bc0b5d794c2e8ac5696de994
+SHA256: 6285a3b9860e51b4928eae454ec87b1bfd9cc6114bf310ceaf2bf779b058347d
+SHA512: 9ebed588e85bc004b84e7a98b4218cd8bae1e81db0d6937035dc6f854d3c307bc7e07e5d5f02706f9b3d58c3ef705445e1df79f396c17f381f96f15c97a8927a
+Description: 控制中心免挂载纯净无授权版
+Name: CCPrimeX
+Author: binglan
+
+Package: com.binglan.kongzhidiy
+Architecture: iphoneos-arm64e
+Version: 9.9.9
+Section: Tweaks
+Maintainer: binglan
+Installed-Size: 3780
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), com.opa334.ccsupport
+Filename: debs/com.binglan.kongzhidiy_9.9.9_iphoneos-arm64e.deb
+Size: 505696
+MD5sum: 724595bc81afeda05e221bc8d29b0c72
+SHA1: eb65d4d78ba155de4ab3240220508aee5fa97bf0
+SHA256: c02987fca4a227670ee49455ce86c4e03fac8671ba57ae56e597d657237f7655
+SHA512: 0a3e379ddae2235572156774aeaf196143dcf04bdbc830a51a2aa95e8fc60590a036736960dfb3aa8723e765e9f21659063bd0c9afee55acc49049bcc9554264
+Description: 控制中心免挂载纯净无授权版
+Name: CCPrimeX
+Author: binglan
+
+Package: com.binglan.snapframe
+Architecture: iphoneos-arm64
+Version: 1.0.2
+Section: Tweaks
+Maintainer: 冰蓝
+Installed-Size: 2272
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Recommends: com.opa334.ccsupport
+Filename: debs/com.binglan.snapframe_1.0.2_iphoneos-arm64.deb
+Size: 434616
+MD5sum: d76d8ea29f4923111654debc1e73acf2
+SHA1: bb697bdf7b9b8b4185496b28184d46c8ce2ba044
+SHA256: b14e8cd46c4d1c7eb341a0d2980db91b841d096a80fe3b68f105bfccac1b2745
+SHA512: 1000d43cffb19108d5f306156ec66bb1183c15678121b02016cc07d061a8e2aff742b2a1496bce4eb528d22583cb147ba68d1248b4736f1ddc4b83422b848a9e
+Description: 全局水印纯净无授权版本
+Name: SnapFrame Lite
+Author: 冰蓝
+
+Package: com.binglan.snapframe
+Architecture: iphoneos-arm64e
+Version: 1.0.2
+Section: Tweaks
+Maintainer: 冰蓝
+Installed-Size: 2272
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Recommends: com.opa334.ccsupport
+Filename: debs/com.binglan.snapframe_1.0.2_iphoneos-arm64e.deb
+Size: 436994
+MD5sum: 14c1de1d634e212ad1e825949d39a039
+SHA1: 78a3cc4da877bfd72a34b62aa90bd524c61c6aff
+SHA256: 738c2afc7261079bf0d939781699c643a4df702641be5fefb12260a817e97b5c
+SHA512: 15de6875fea22762e5faef87fd6bbafde7689c1a2e5d40a70137c01b92663f8162c43cd0caa6c2b2789d2b93fca5bd3ffaf4d9da37124b655ba73f332d8e999f
+Description: 全局水印纯净无授权版本
+Name: SnapFrame Lite
+Author: 冰蓝
 
 Package: com.binglanqjsy.deb
 Architecture: iphoneos-arm64
@@ -4173,6 +4329,24 @@ Author: thefool
 Icon: https://huayuarc.github.io/icon/CCAudioPlay.png
 SileoDepiction: https://tlzypjy.github.io/jb-repo/depictions/com.thefool.ccaudioplay.json
 
+Package: com.tiao.linearitycurvecrack
+Architecture: iphoneos-arm64e
+Version: 1.1-1
+Section: Tiao-Cracks
+Maintainer: Tiao
+Installed-Size: 88
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: firmware (>= 15.0), mobilesubstrate
+Filename: debs/com.tiao.linearitycurvecrack_1.1-1_iphoneos-arm64e.deb
+Size: 23830
+MD5sum: b1d28c441582abd95ff5d17b9755237d
+SHA1: 4b353e69eac09d667863465f57091f730481aa04
+SHA256: 42cc2b195a6b543c053262f58e15cd4d1b74dbd84323e3f037e2264c5cb229e0
+SHA512: 6cabc2168ea9a1ee034e79cb9eae9ce5409d11df736d8d47fd4ae0c3015d8335272bf48c508920bac065caab5fd7d10ba7a34c13997f0800cd36898788a62493
+Description: LinearityCurveCrack
+Author: Tiao
+Name: LinearityCurve Crack
+
 Package: com.tigisoftware.filza64bit
 Architecture: iphoneos-arm64e
 Version: 5.0.1-4
@@ -5649,6 +5823,23 @@ Description: Recognize the type of data in a file using "magic" numbers
  tells you in words what kind of data a file contains.
  .
  This package contains the file program itself.
+
+Package: com.be-huge.floating-view
+Architecture: iphoneos-arm64
+Version: 1.5.9
+Section: Tweaks
+Maintainer: be-huge
+Installed-Size: 3392
+Depends: dev.theos.orion (>= 1.0.0), firmware (>= 12.2)
+Filename: debs/floatingView.1.5.9.deb
+Size: 664308
+MD5sum: 8990c6487d32a1b093c7cab5bb071a3b
+SHA1: 3e4bb96bab86a5737b652d596e31f18a5e2fede3
+SHA256: 77810a9b70bea973a1d513fa894b74360b192a91c94c64c7b8205d1e79bfaada
+SHA512: 2e2c59f9a083a10d16b01fd90652edc3f5c48c53abb6932fc9a7432b2b2378e8bc5db6bac0582d53c9b68273c9bb9b7dd7660957fee472d9783a84837e3a3c2b
+Description: 分屏，不必太复杂，一切从简即可。
+Author: be-huge
+Name: floatingView
 
 Package: com.qy.freememory
 Architecture: iphoneos-arm64e
