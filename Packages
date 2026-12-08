@@ -1548,6 +1548,50 @@ Description: 内置离线版，在16系统隐根状态测试正常，其他系�
 Name: TrollOpen 无根（免授权）
 Author: 一刀
 
+Package: com.codex.ccplayer
+Architecture: iphoneos-arm64e
+Version: 1.7.226-1
+Section: 实用工具
+Maintainer: 夜辰
+Installed-Size: 2048
+Depends: firmware (>= 14.0), preferenceloader
+Filename: debs/com.codex.ccplayer_1.7.226-1_iphoneos-arm64e.deb
+Size: 16201456
+MD5sum: 9afe7929ad8a002e9807cbf889cb837a
+SHA1: cf5ca02e6e88bbffa91e4b1fc1d7720057158355
+SHA256: 57c90c7bdfedd6e16d04cf0cf0b17d4ca407d8785f5b0ff7132687152ada18c1
+SHA512: 731d5eab5d0dbf8d462cb23ddf11d16d977c5b689b11c026b30a06df65bd81e846e6b38ebc9d080f8b22a353c04840d058a41e3527ce9bbf5c009ca7773bf679
+Description: 这是一款加强控制中心3x2/4x2播放器美化的插件，隐根版，38.8元激活作者微信Pb_0504_作者QQ：860059661
+Name: CC 播放器（免授权）
+Author: 夜辰
+
+Package: com.codex.ccplayer
+Architecture: iphoneos-arm64
+Version: 1.7.599
+Section: 实用工具
+Maintainer: 夜辰
+Installed-Size: 2048
+Depends: firmware (>= 14.0), ellekit | mobilesubstrate, preferenceloader
+Filename: debs/com.codex.ccplayer_1.7.599_iphoneos-arm64.deb
+Size: 4309704
+MD5sum: ae201843a235b5b4ba5ad93e0e6e6b11
+SHA1: 0ea46fb95c4cce2bd59184ab7fb9723605ef4b79
+SHA256: ca2c24ee0d96f07005fa135fa93e89ca744f85116f743c8cf389678a2e879069
+SHA512: b57a633d04db5c7b6237588dac62100a00d5abcddc099aca12186bc1f7d760a3f9f0cc1cb8f73d6b144f1008de9aa31df1e99d80bb869018386dbdb1fe9764f1
+Description: 加强控制中心 3x2 / 4x2 音乐播放器美化的插件，把系统控制中心的音乐模块换成自定义样式，支持封面遮罩、歌词与进度环。
+  【核心功能】
+  - 模块布局：自定义封面、标题、歌词、进度条的位置与尺寸，支持 3x2 与 4x2 两种规格
+  - 封面遮罩：内置 Canvas、CircleRadius、Default、DiscAlt2、Faded、HalfDisc、Radius、Rose 等多套遮罩，可导入自制素材
+  - 显示项开关：专辑图、歌词、进度条、专辑进度环、暂停/无后台时隐藏按钮、不放歌时显示按钮
+  - 触觉反馈、自动日志收集、外观自定义、背景与素材
+  - 配置管理：一键导出 / 导入配置，可回娘胎重造（重置为默认）
+  【使用说明】
+  - 设置路径：设置 → cc播放器设置
+  - 需配合 Apple Music / 正在播放的音乐使用，控制中心添加「音乐」模块后才会显示效果
+  - 本版为 1.7.599 无根版（arm64），支持 iOS 14.0 及以上
+Name: CC 播放器（免授权）
+Author: 夜辰
+
 Package: com.crctdd.stayalivelite
 Architecture: iphoneos-arm64e
 Version: 0.1.7
@@ -4105,6 +4149,30 @@ Description: 微信主题盒子
 Name: 主题盒子（免授权）
 Author: Mao
 
+Package: com.thefool.ccaudioplay
+Architecture: iphoneos-arm64e
+Version: 2.0
+Section: 系统美化
+Maintainer: thefool
+Installed-Size: 29540
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: debs/com.thefool.ccaudioplay_2.0_iphoneos-arm64e.deb
+Size: 25276452
+MD5sum: 39e49a7dcc40baff8766389fd4d93c7c
+SHA1: f11feba0d9eb3be19dacc136d57e8f29db7035e4
+SHA256: 3447a19c8b1654d0506a34a37018e157bfcf4f38b4506e742820430777f8e82c
+SHA512: b0e81a03f3c75a0632c7cc4bd1d028314a4bf3bee9c79deecd7fe7ea5f1d941d2d7d37776d0d4ae2519b8b16604169217682c9384e804d4ba0b22bad7ae7dbf0
+Description: 控制中心音频播放器美化插件，TL 回收站基于原版 CCAudioPlay 二次修改。在保留原版界面美化的基础上，新增素材库与播放控制增强，支持随机播放、顺序播放、固定播放三种模式，并优化控制中心收放时的播放联动。
+  【核心功能】
+  - 素材库：内置音频素材管理，可添加、导入、预览、删除自定义音频
+  - 播放模式：随机播放 / 顺序播放 / 固定播放，一键切换
+  - 播放联动：关闭控制中心时自动暂停播放，重新下拉控制中心后自动继续播放
+  - 播放器美化：控制中心音频模块界面美化（原版功能完整保留）
+Name: CCAudioPlay 控制中心播放器美化
+Author: thefool
+Icon: https://huayuarc.github.io/icon/CCAudioPlay.png
+SileoDepiction: https://tlzypjy.github.io/jb-repo/depictions/com.thefool.ccaudioplay.json
+
 Package: com.tigisoftware.filza64bit
 Architecture: iphoneos-arm64e
 Version: 5.0.1-4
@@ -4976,6 +5044,32 @@ Name: CopylogX（wkk）
 Author: wkk
 Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
 
+Package: com.wkk.copylogx
+Architecture: iphoneos-arm64e
+Version: 1.2-3
+Section: Tweaks
+Maintainer: wkk
+Installed-Size: 1732
+Depends: firmware (>= 15.0), firmware (<< 18.0), mobilesubstrate, preferenceloader
+Filename: debs/com.wkk.copylogx_1.2-3_iphoneos-arm64e.deb
+Size: 261416
+MD5sum: d3f2c1fde62593c26f809da4bc472678
+SHA1: b68f0dbd2446c5460753d3ac737f9c76be5a556d
+SHA256: ecbe2e9b470a7f7c4f2d064d283cf556666dc43a99757ddb12b13811fedc4c45
+SHA512: 31614e3952231a5f1a68ae5a8a181e86756c36632a72ba81b8100b7e7fc3620025663c2a2d625c1304032c8058434b3f0bab414303f81d0ed101b34bc85d54fe
+Description: 剪贴板与复制历史面板插件，从屏幕边缘上滑呼出记录面板，把复制过的文本、图片、文件集中存放并分类收藏。
+  【记录面板】记录条数上限、备注方式与显示、收藏夹与收藏/分类排序，默认页面与精细化页面可分别指定
+  【面板外观】竖屏/横屏高度、左右间距、圆角、阴影、毛玻璃强度、分类按钮间距，以及最小上滑距离/速度、最大横向偏移
+  【复制反馈】复制成功的提示音与震动，面板呼出震动
+  【内容保存】保存文本、图像、文件，支持文件重命名、文件发送时显示原名，显示小黄点提示
+  【使用说明】
+  - 设置路径：设置 → CopylogX
+  - 本版 1.2-3 为隐根版（arm64e），支持 iOS 15.0 至 17.x
+Name: CopylogX（wkk）
+Author: wkk
+Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
+SileoDepiction: https://tlzypjy.github.io/jb-repo/depictions/com.wkk.copylogx.json
+
 Package: com.wkk.glasssuitex
 Architecture: iphoneos-arm64e
 Version: 1.1-0-arm64e
@@ -5050,6 +5144,33 @@ Description: 键盘调整。
 Name: KeyboardX（wkk）
 Author: wkk
 Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
+
+Package: com.wkk.keyboardx
+Architecture: iphoneos-arm64e
+Version: 1.2-2end
+Section: Tweaks
+Maintainer: wkk
+Installed-Size: 568
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Filename: debs/com.wkk.keyboardx_1.2-2end_iphoneos-arm64e.deb
+Size: 75354
+MD5sum: 4c5ee5467665d6a9d13d76856748cf06
+SHA1: 90892cd8c0b6b74574245295040a58d90d21d691
+SHA256: 2205d0b35aa6255aa49dbb3b4d301022fb553ec910eeab4fd63893e1c67426b7
+SHA512: f9527e748a3c0a5a08275d5e4fc646c880c78d40d51a16d57753585696518f3c5555195ad217055b9b517d9ddeb85f718efe46b9da49a684923a17643e38c371
+Description: 键盘外观与手感自定义插件，覆盖系统输入法与微信、搜狗、百度、讯飞、豆包等第三方输入法。
+  【原生输入法】键帽放大数值、系统键盘圆角、下滑关闭键盘、敲击震动反馈、隐藏敲击阴影与候选词高亮、隐藏竖线/倒三角、隐藏九宫格分割线、修复 SwipeExtenderX 闪退
+  【候选词渐变】可分别设置起始与末尾颜色，原生输入法、微信、搜狗/百度/讯飞/豆包输入法各自独立
+  【微信输入法】微信键盘圆角、隐藏候选词高亮、隐藏微信输入法 logo
+  【全输入法通用】丝滑光标、隐藏地球与听写键、全输入法外部圆角、降低键盘底部高度（0～100）、自定义键盘背景颜色（浅色/深色分别设置）
+  数值填 0 表示关闭该项；已弹出的键盘可能需要收起后重新呼出才生效
+  【使用说明】
+  - 设置路径：设置 → KeyboardX
+  - 本版 1.2-2end 为隐根版（arm64e）
+Name: KeyboardX（wkk）
+Author: wkk
+Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
+SileoDepiction: https://tlzypjy.github.io/jb-repo/depictions/com.wkk.keyboardx.json
 
 Package: com.wkk.onestepx
 Architecture: iphoneos-arm64e
