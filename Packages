@@ -938,6 +938,25 @@ Icon: https://img.chariz.cloud/icon/appaze3/icon@3x.png
 
 Package: com.axs.debpush
 Architecture: iphoneos-arm64
+Version: 5.2.0-12
+Section: Axs-Tweaks
+Maintainer: Axs
+Installed-Size: 608
+Depends: firmware (>= 15.0), dpkg
+Filename: debs/com.axs.debpush_5.2.0-12_iphoneos-arm64.deb
+Size: 103986
+MD5sum: cd7bc2151212f58fa33568d554ea7680
+SHA1: 59b4d0fbc1be9a00f92323c08bff15f3831c512a
+SHA256: 7a8222d8a5d36556791c4cfa7d918a31eb88610d627fc13ab6abb2bd9abe9f4e
+SHA512: 238f748d6c4056601499b55cb719e3872cc07e19ceeada771f1119701b2bcb58b6b6c35452f0794a047262c8f12a80caff7824f27d4b63b2dbf207bd5108884d
+Description: 把本地 deb 生成 Sileo 源索引并推送到 GitHub 仓库，初次使用需要修复联网权限。
+Name: DebPush
+Author: Axs
+Icon: https://axs66.github.io/pro/icon/debpush.png
+Sileodepiction: https://axs66.github.io/pro/sileodepiction/debpush/js.json
+
+Package: com.axs.debpush
+Architecture: iphoneos-arm64
 Version: 5.2.0-9
 Section: Axs-Tweaks
 Maintainer: Axs
