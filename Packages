@@ -5513,6 +5513,40 @@ Description: 小莫助手 - 微信消息隐藏与联系人管理插件
 Name: 微信独立密友（免授权）
 Author: xiaomo
 
+Package: com.xx.supervolume
+Architecture: iphoneos-arm64e
+Version: 0.1.12
+Section: Tweaks
+Maintainer: xx
+Depends: mobilesubstrate, preferenceloader, firmware (>= 16.0), firmware (<< 17.3.2)
+Filename: debs/com.xx.supervolume-0.1.12-roothide.deb
+Size: 106080
+MD5sum: 895e6cc9b49b079316dea65c9ee2b521
+SHA1: 2ddb99d94a1cbdbcd09e0f0c3e6dbab66fd1ba98
+SHA256: 65df2e9857e32c548fca901b9ae55abe384f912751cb1b2c50840242e53646f8
+SHA512: a7e834f3d2f09218b76046b704fd7c540dbeecc5f68e96a88102c38047a55272d1e50403f9594751c879e7ce421d2f0463cce0d2665facf96fa2eb1e629f0ba1
+Description: Independent AVPlayer and AVAudioPlayer volume with optional playback mixing on iOS 16.0-17.3.1.
+Name: 多路音频控制
+Author: xx
+Icon: file:///Library/PreferenceBundles/SuperVolumePrefs.bundle/icon@3x.png
+
+Package: com.xx.supervolume
+Architecture: iphoneos-arm64
+Version: 0.1.12
+Section: Tweaks
+Maintainer: xx
+Depends: mobilesubstrate, preferenceloader, firmware (>= 16.0), firmware (<< 17.3.2)
+Filename: debs/com.xx.supervolume-0.1.12-rootless.deb
+Size: 83112
+MD5sum: 774bd69749ba529b25e5a390d96ffd72
+SHA1: aa0c83ec965f9b535f72ffa76ff9cc8834db0bd5
+SHA256: 6712e982e0ea5d87160be1edd3129cab3d8c3d7b91d77f9a2eccd337a13ea29d
+SHA512: 30016d1e1714a9e0ffaae2d6c88b8fdaa27a6890d803eaec81ff4a9e2c7fe213aca7b6cc1558b9f2a7b9ae2cb9fe62254a232cabcdb8f90346d59f9a0cf6c61f
+Description: Independent AVPlayer and AVAudioPlayer volume with optional playback mixing on iOS 16.0-17.3.1.
+Name: 多路音频控制
+Author: xx
+Icon: file:///var/jb/Library/PreferenceBundles/SuperVolumePrefs.bundle/icon@3x.png
+
 Package: com.xybp888.callassist16.dopamine.roothide
 Architecture: iphoneos-arm64e
 Version: 3.1.1
