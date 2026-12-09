@@ -6153,6 +6153,63 @@ Description: Optional process and tweak configuration for libhooker on RootHide 
 Name: libhooker Configurator
 Author: CoolStar (libhooker Configurator), Doimty (roothide port)
 
+Package: org.coolstar.libhooker-configurator
+Architecture: iphoneos-arm64e
+Version: 1.5.9.3
+Priority: optional
+Section: Tweaks
+Maintainer: Doimty
+Depends: firmware (>= 15.0), firmware (<< 18.0), roothide, org.coolstar.libhooker (>= 1.6.9-23)
+Filename: debs/org.coolstar.libhooker-configurator_1.5.9.3_iphoneos-arm64e.deb
+Size: 436260
+MD5sum: 8ac273de515c674e56cc1f0b8b2b77d1
+SHA1: 584e19a78264dd76924b3ef53057170975ffdfa4
+SHA256: 19660cbf21d263252472a01f5e2c74be2affb2379fcf7e5315ff81e851f3baa3
+SHA512: d513c6446efd3248d01977dc089005b5b63ce159ceb63a02280a18abf65ba322416a3f888f4cd6526732312773bcca63c1e983d370bbacc35583464268e529f7
+Description: Optional process and tweak configuration for libhooker on RootHide Procursus.
+ This product includes software developed by CoolStar.
+ Licensed for the Procursus bootstrap only.
+Name: libhooker Configurator
+Author: CoolStar (libhooker Configurator), Doimty (roothide port)
+
+Package: org.coolstar.libhooker-configurator
+Architecture: iphoneos-arm64e
+Version: 1.5.9
+Priority: optional
+Section: Tweaks
+Maintainer: Doimty
+Depends: firmware (>= 15.0), firmware (<< 18.0), roothide, org.coolstar.libhooker (>= 1.6.9-23)
+Filename: debs/org.coolstar.libhooker-configurator_1.5.9_iphoneos-arm64e.deb
+Size: 401588
+MD5sum: 28b2da3fd517332ded773eb99b9da206
+SHA1: 5e95b4b7977815dfdf6a187406aa11c484315502
+SHA256: 51ebd4ad54c20ec152d0e31958122572d9f5a1dbe17591f0dbfc92f134d453fd
+SHA512: 299100e4e1d48827f92898446949e7394cd0d59abf831638503b3e3acd0c66363ef7eb064d988ed8530d9ff1c0782506f22dc2b9db38f80dd2442d502ab6342a
+Description: Optional process and tweak configuration for libhooker on RootHide Procursus.
+ This product includes software developed by CoolStar.
+ Licensed for the Procursus bootstrap only.
+Name: libhooker Configurator
+Author: CoolStar (libhooker Configurator), Doimty (roothide port)
+
+Package: org.coolstar.libhooker-configurator
+Architecture: iphoneos-arm64e
+Version: 1.6.0
+Priority: optional
+Section: Tweaks
+Maintainer: Doimty
+Depends: firmware (>= 15.0), firmware (<< 18.0), roothide, org.coolstar.libhooker (>= 1.6.9-36)
+Filename: debs/org.coolstar.libhooker-configurator_1.6.0_iphoneos-arm64e.deb
+Size: 547760
+MD5sum: 6b381894cfeed9f130791664bc528874
+SHA1: 90058d6d6ae8192e73f0650e191b4a39ada4545b
+SHA256: a9ff24def378033236db6d6f920523ef7d44a5617998ecb30cb9eba7d609b0c5
+SHA512: 61a485479085186343fa1b04b92f96ba1201385b2103f3c56a0883975af4260b751896a10ab56e1302b3949c36ac429721acd219e95d39487fae9852d342a61c
+Description: Optional process and tweak configuration for libhooker on RootHide Procursus.
+ This product includes software developed by CoolStar.
+ Licensed for the Procursus bootstrap only.
+Name: libhooker Configurator
+Author: CoolStar (libhooker Configurator), Doimty (roothide port)
+
 Package: org.coolstar.libhooker
 Architecture: iphoneos-arm64e
 Version: 1.6.9-27
@@ -6193,6 +6250,29 @@ MD5sum: 9e52215f8b0c9381c64f26182408e45d
 SHA1: e4259e78cc85bed880adf5fa83f0f4309af7200d
 SHA256: a1dc9cb6eafac6c080567359a7066b24e2281b153b5a4813f8da93457f47401e
 SHA512: 996f5d4b7c39246a768817a8f42d4ea21321419ba1df3d890a9ffa80faadeb25bfa47cb7500f5f0c3053f99406ef328a82f540c7db80c899bb45daca6769c547
+Description: libhooker engine, tweak loader and safe mode for iOS 15+ roothide
+Name: libhooker
+Author: CoolStar (libhooker), Doimty (roothide port)
+Icon: https://doimty.github.io/icons/org.coolstar.libhooker.png
+Depiction: https://doimty.github.io/depictions/org.coolstar.libhooker/
+
+Package: org.coolstar.libhooker
+Architecture: iphoneos-arm64e
+Version: 1.6.9-36
+Priority: optional
+Section: Tweak Injection
+Maintainer: Doimty
+Installed-Size: 648
+Provides: ellekit (= 1.2-3), mobilesubstrate (= 99)
+Depends: firmware (>= 15.0), firmware (<< 18.0), roothide
+Conflicts: ellekit, mobilesubstrate, com.ex.substitute, science.xnu.substitute, com.saurik.substrate.safemode
+Replaces: ellekit, mobilesubstrate, com.ex.libsubstitute
+Filename: debs/org.coolstar.libhooker_1.6.9-36_iphoneos-arm64e.deb
+Size: 54942
+MD5sum: 7fc878e2155772d653aa6e902faf1b44
+SHA1: 2f830f137a66e631a72c2b515f567c5d9ac59bb1
+SHA256: 42c84cd4c37b526863332c436fae1e7cd1cf9a9faecc5a24e10bc58c1f99042e
+SHA512: 056585a983aaf30c6d204d340f8b5fff3638cc7616d121413c8f8e38bd102caf192f9707b2b4bd7fd926f8d972fee5c3a0b64839ceee8ef72c27bc2325808930
 Description: libhooker engine, tweak loader and safe mode for iOS 15+ roothide
 Name: libhooker
 Author: CoolStar (libhooker), Doimty (roothide port)
