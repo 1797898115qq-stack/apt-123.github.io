@@ -1,16 +1,20 @@
-Origin: 牛马源
-Label: 牛马源
+Origin: 破解专用源
+Label: 破解专用源
 Suite: stable
 Version: 1.0
-Codename: ios
-Architectures: iphoneos-arm64 iphoneos-arm64e
+Codename: iOS
+Architectures: iphoneos-arm64 iphoneos-arm64e iphoneos-arm
 Components: main
-Description: 牛马源
-Support: https://1797898115qq-stack.github.io/apt-123.github.io/
-Icon: https://1797898115qq-stack.github.io/apt-123.github.io/CydiaIcon.png
+Description: 自用插件分享，有问题请卸载！！！
+Date: Fri, 11 Dec 2026 04:01:23 +0800
+NotAutomatic: No
+
 MD5Sum:
- 18ebb8cec6a0685df7d54194fe291309  400009 Packages
- d8141bebeb87965b746a2c33e68ecd52  131182 Packages.gz
+ 6e49ddd7d04bc80622a63290a63e4a29 353657 Packages
+ c50703a095bc25a2099de563c7047bcd 99583 Packages.gz
+SHA1:
+ c8651086a7a61d4a8a232d351d9450189ac7c47e 353657 Packages
+ 91d267fab71bd85466d67e9008ed91b2d4433e98 99583 Packages.gz
 SHA256:
- cb47c2b1f5d44691da6e2351f76fea2a11052e4a5437fac07b060d1f7c82e5a0  400009 Packages
- 08f932610efe1464bf380a2a023c9d287dd4e7a14f11132d86654988bdfd11e8  131182 Packages.gz
+ 8abac9372e149ff100a0759048761b11c0cef9328feb90cc2954e94aa88bb5ac 353657 Packages
+ 51e4d818679f63ac6849ed45fa718d3e994e5ab2bd0a896de9067d4aef49be29 99583 Packages.gz
