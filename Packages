@@ -1861,6 +1861,40 @@ Name: AppTools15-17(RootHide)
 Author: aReo
 Sileodepiction: https://xiangfeidexiaohuo.github.io/sileodepiction/apptools/js.json
 
+Package: com.doimty.fiona
+Architecture: iphoneos-arm64
+Version: 0.4-4
+Section: Tweaks
+Maintainer: doimty
+Installed-Size: 304
+Depends: firmware (>= 15.0)
+Filename: debs/com.doimty.fiona_0.4-4_iphoneos-arm64.deb
+Size: 5158
+MD5sum: 7af5500a0720280e705d3574eb18ce3a
+SHA1: 48e435b6dfb96e0f1d89b26ce597310af78ec139
+SHA256: 3a6040ced9b060fc753568b6925b1f158ad40fb5b0cbd57f22f93e784113b7e6
+SHA512: f0a058aed4affc4e7573fcb1979f40f7f136ff9894f6d4e7ca636a1391ad9c755395c44d83e5c011645458f9d696f838c1b4216f09d3b006010cb1b02636ff47
+Description: Keeps Wi-Fi connected while locked and shows weak networks (below -80 dBm) in the Wi-Fi list. Also keeps Personal Hotspot on after the last client leaves (iOS 15.1.1 on iPhone 13 Pro Max only; off elsewhere). No settings. Active right after install.
+Name: Fiona
+Author: doimty
+
+Package: com.doimty.fiona
+Architecture: iphoneos-arm64e
+Version: 0.4-4
+Section: Tweaks
+Maintainer: doimty
+Installed-Size: 304
+Depends: firmware (>= 15.0)
+Filename: debs/com.doimty.fiona_0.4-4_iphoneos-arm64e.deb
+Size: 5096
+MD5sum: 1d14408d1f5969d4bc1c18a17d985de1
+SHA1: 82ecd8d602a4e8e076ccf16bba1c3de5802aac49
+SHA256: 29d0bca9e53e56120f82c64319d2d406d93d264c89c555e8713d0c6c6122d8ed
+SHA512: 9b3ebf3cd68bec934be5a64becd701ce841985b96d92a21415a664cf0945fc5460f90d4391b42942f6c8f51fa4c1871266d508967eff2f5bdeeedd03d1901d7a
+Description: Keeps Wi-Fi connected while locked and shows weak networks (below -80 dBm) in the Wi-Fi list. Also keeps Personal Hotspot on after the last client leaves (iOS 15.1.1 on iPhone 13 Pro Max only; off elsewhere). No settings. Active right after install.
+Name: Fiona
+Author: doimty
+
 Package: com.doimty.insulation
 Architecture: iphoneos-arm64
 Version: 0.1.43.3
@@ -1940,6 +1974,48 @@ SHA512: 447ffacc7b6c335adc3fbadb1d2fe0ef5352f8b98bc3b9fcdf658474144b03782514ae6a
 Description: 解除温控，一切从简即可。支持命令行切换模式：ins off（原生温控）/ ins low（低功耗）/ ins max（全性能）/ ins status（查看当前模式）
 Name: insulation
 Author: be-huge & doimty
+
+Package: com.doimty.vedette
+Architecture: iphoneos-arm64
+Version: 1.2.3
+Section: Tweaks
+Maintainer: doimty
+Installed-Size: 1996
+Depends: firmware (>= 15.0), preferenceloader, mobilesubstrate (>= 0.9.5000), com.opa334.altlist
+Conflicts: com.udevs.vedette
+Replaces: com.udevs.vedette
+Filename: debs/com.doimty.vedette_1.2.3_iphoneos-arm64.deb
+Size: 401044
+MD5sum: a6b1048f26aaffdffb89b8c7288e0534
+SHA1: 7205be66c5e64f6f00b5af45412094ec147c408d
+SHA256: 3d997e772f3191fa5673b3d9b1d854b94eb8b92066f2a78b187aeafbbe18ae92
+SHA512: 63fda09103a7bb9e0ce3032fc24911a6c72ed16e9be8b0a3a3fc027a448003c6731ffd619aae7a0be71f26ad49eb8aefaaffebbb4ae872bb18f23f49e13c6fe3
+Description: 按应用与守护进程独立管理 CPU 限制和 nice 调度优先级，支持内存上限及回收优先级规则
+Name: Vedette
+Author: doimty
+Icon: https://doimty.github.io/icons/com.doimty.vedette.png
+Depiction: https://doimty.github.io/depictions/com.doimty.vedette/
+
+Package: com.doimty.vedette
+Architecture: iphoneos-arm64e
+Version: 1.2.3
+Section: Tweaks
+Maintainer: doimty
+Installed-Size: 1976
+Depends: firmware (>= 15.0), roothide, preferenceloader, mobilesubstrate (>= 0.9.5000), com.opa334.altlist
+Conflicts: com.udevs.vedette
+Replaces: com.udevs.vedette
+Filename: debs/com.doimty.vedette_1.2.3_iphoneos-arm64e.deb
+Size: 394788
+MD5sum: 0502afbfb2594fcde72e5e7b79542a80
+SHA1: 3d62165308e4d309b6d54e4b8e44754eded11624
+SHA256: a54157e5852cd4a60e3e6c038848ebb2afaafc07a4a1c69419e0185c663f7bd9
+SHA512: 1b1794b6a8eca4c76f446f1e178f6cc7ff3e19fcdbc4ba3efcd31a0ba19c55c28cde1cd0bb249048ec3abc4646feb73d720c3fef96c626e7ecab81b29adf94ca
+Description: 按应用与守护进程独立管理 CPU 限制和 nice 调度优先级，支持内存上限及回收优先级规则
+Name: Vedette
+Author: doimty
+Icon: https://doimty.github.io/icons/com.doimty.vedette.png
+Depiction: https://doimty.github.io/depictions/com.doimty.vedette/
 
 Package: com.duckduck.randomapp
 Architecture: iphoneos-arm64
