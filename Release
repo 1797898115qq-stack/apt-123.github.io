@@ -8,20 +8,9 @@ Components: main
 Description: 牛马源
 Support: https://1797898115qq-stack.github.io/apt-123.github.io/
 Icon: https://1797898115qq-stack.github.io/apt-123.github.io/CydiaIcon.png
-Date: Sat, 12 Dec 2026 05:49:17 +0800
-
 MD5Sum:
- ca638c35118f52fbf2dd7f4c23567dee 382074 Packages
- cb9b42b6468c072ec813f0b4c4e5c2a4 129050 Packages.gz
-SHA1:
- 3d9064eff64257b4bc2b044dfd7a233876614c9e 382074 Packages
- 79a3fdb74bac6f28630ab23200b9bf6c35603b63 129050 Packages.gz
+ 91852f0d5efe0f273e5b64bb5a796223  410156 Packages
+ cd35fd261bcf4be45d16a131a884dffa  134743 Packages.gz
 SHA256:
- efded929c1a704051d876656cbc4122ef7eeba7b75153811a71a84a55e50e307 382074 Packages
- 7fdf33467eb8e6496c3c0d4d9b320fd08aaab0dd1bcec4d102cf2cd200b6197a 129050 Packages.gz
-MD5Sum:
- 1aec4ae4b742feab8999660646e595ef 104499 Packages.bz2
-SHA1:
- b12cc664bb0f42290a5dfbd83bee30aa62e5637b 104499 Packages.bz2
-SHA256:
- 6702e1372903a679570f27f363c74ea8f3b97c984b4a4d64ec18aa1006a247e2 104499 Packages.bz2
+ ebb238c356840aeacb5c06bee78d35e7b61dea04c770661e9ab425003eec1e8e  410156 Packages
+ b262d0f62ad360846e6fc3f64cf1819fc588a89170f4ffe0b66cff8c6185c02c  134743 Packages.gz
