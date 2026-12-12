@@ -7048,6 +7048,26 @@ Icon: https://img.chariz.cloud/icon/alderis/icon@3x.png
 Support: https://hashbang.productions/support/
 dev: hbang
 
+Package: xyz.cypwn.hellokeyboardai
+Architecture: iphoneos-arm64
+Version: 6.6.6-10k
+Section: Tweaks
+Maintainer: CyPwn
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Conflicts: cn.zqbb.hello.keyboard.ai, com.zqbb.hello.keyboard.ai
+Filename: debs/xyz.cypwn.hellokeyboardai_6.6.6-10k_iphoneos-arm64.deb
+Size: 12148526
+MD5sum: 113062096237856d155f55f994172ef4
+SHA1: fbb2b524e1c0d07a5ba288f69f3b51d148b8e55c
+SHA256: 1a00554f7ae641553329684625e7c2e67ec78a88d98550c85d0e29ad47294194
+SHA512: 785f5e14e13c2a10664385cd49431a9b10963242d216029043f4ce17533707174941af2ff37f1962d4f556965dc9c9e773036fdfb655706290c7c465c78f5988
+Description: Quickly activate AI mode.
+Depiction: https://repo.cypwn.xyz/depiction/3721
+SileoDepiction: https://repo.cypwn.xyz/sileo_depiction/3721
+Icon: https://repo.cypwn.xyz/packages/HelloKeyboardAI-Rootless/icon.png
+Name: HelloKeyboardAI
+Author: zqbb
+
 Package: xyz.cypwn.remotecompanion
 Architecture: iphoneos-arm64e
 Version: 8.0.11
