@@ -2014,6 +2014,48 @@ Description: 解除温控，一切从简即可。支持命令行切换模式：i
 Name: insulation
 Author: be-huge & doimty
 
+Package: com.doimty.insulation
+Architecture: iphoneos-arm64
+Version: 1.0.0
+Section: Tweaks
+Maintainer: doimty
+Installed-Size: 968
+Provides: com.be-huge.insulation
+Depends: firmware (>= 15.0), mobilesubstrate (>= 0.9.5000), preferenceloader
+Recommends: com.opa334.ccsupport
+Conflicts: com.be-huge.insulation
+Replaces: com.be-huge.insulation
+Filename: debs/com.doimty.insulation_1.0.0_iphoneos-arm64.deb
+Size: 119452
+MD5sum: bb585fccfd6f09824945b35d8fbcb3d8
+SHA1: 1c923524f9737c972e736ada5a760dcedfef8305
+SHA256: 5fbba4b381a80a4eb4d256fb22600bd5d2046f74a2903ceba682814d5ddb4ffc
+SHA512: 1bbddbab8d41f571fc52257c9f809c17a4fb2a75c6ce7f2b60b3343dc656b3abce74dbbfc9486e882bc851bfa2ae6c010fe8cfa03fc04ff98e2e3ccb3aa77153
+Description: 解除温控，一切从简即可。支持命令行切换模式：ins off（原生温控）/ ins low（低功耗）/ ins max（全性能）/ ins status（查看当前模式）
+Name: insulation
+Author: be-huge & doimty
+
+Package: com.doimty.insulation
+Architecture: iphoneos-arm64e
+Version: 1.0.0
+Section: Tweaks
+Maintainer: doimty
+Installed-Size: 968
+Provides: com.be-huge.insulation
+Depends: firmware (>= 15.0), mobilesubstrate (>= 0.9.5000), preferenceloader
+Recommends: com.opa334.ccsupport
+Conflicts: com.be-huge.insulation
+Replaces: com.be-huge.insulation
+Filename: debs/com.doimty.insulation_1.0.0_iphoneos-arm64e.deb
+Size: 116666
+MD5sum: 0a602d4265eaef0cddf67921c580a68c
+SHA1: 7d945eea2d6c561f7895f096fd147ea91b2328e0
+SHA256: da68a3a4604a185aeb7159e68e8d75387a435186f70f0257c16d1fd8df9b4041
+SHA512: 0aff04fe1aa1f05b034e77e41cc9f1c99738e3641d01b0a5424aaf80906fc39b24eadbd2f13f07e3871f1cfe12b235a9723554569f9634761e21f9e89d66e981
+Description: 解除温控，一切从简即可。支持命令行切换模式：ins off（原生温控）/ ins low（低功耗）/ ins max（全性能）/ ins status（查看当前模式）
+Name: insulation
+Author: be-huge & doimty
+
 Package: com.doimty.vedette
 Architecture: iphoneos-arm64
 Version: 1.2.3
